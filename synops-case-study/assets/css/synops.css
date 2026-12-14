@@ -1,0 +1,119 @@
+/* =========================================================================
+   SynOps 2.0 — case-study additions
+   Loads after portfolio-base.css and case-study.css (unmodified copies of
+   the engineering case study's styles). Everything is scoped to .syn and
+   only covers patterns the shared stylesheet doesn't have.
+   Project colour: deep violet + lilac, matching the product's own UI.
+   ========================================================================= */
+
+/* ---------- Project tokens (override the shared .eng palette) ---------- */
+.eng.syn {
+  --night: #15112a;
+  --night-2: #1e1838;
+  --night-line: #342b5c;
+  --sky: #b9a2ff;             /* accent on dark surfaces */
+  --sky-deep: #5b2fd0;        /* accessible accent on light surfaces */
+  --lilac: #ffd479;
+  --mist: #f1ecfd;
+  --body-lt: #c2b9df;
+}
+.syn .cover__grid-bg { background-image: linear-gradient(rgba(185,162,255,.07) 1px, transparent 1px), linear-gradient(90deg, rgba(185,162,255,.07) 1px, transparent 1px); }
+.syn .cover__glow { background: radial-gradient(circle, rgba(140,92,255,.28), transparent 62%); }
+.syn .cs-bar__back:hover { color: var(--sky-deep); }
+
+/* ---------- Browser frame (hero + landing page) ---------- */
+.browser { margin: clamp(40px, 6vw, 72px) 0 0; border-radius: var(--shot-radius); overflow: hidden; background: #fff; box-shadow: 0 30px 80px rgba(0,0,0,.45), 0 0 0 1px rgba(255,255,255,.08); }
+.browser__bar { display: flex; align-items: center; gap: 6px; padding: 10px 14px; background: #ece9f5; }
+.browser__bar i { width: 10px; height: 10px; border-radius: 50%; background: #cfc8e4; }
+.browser__bar span { margin-left: 10px; padding: 3px 12px; border-radius: 999px; background: #fff; font: 500 11px var(--font-ui); color: #6b6585; }
+.browser img { width: 100%; height: auto; }
+.browser figcaption { padding: 12px 16px; background: var(--night-2); color: var(--body-lt); font-size: 12.5px; line-height: 1.5; }
+
+/* ---------- Video (crops the recording's top strip; controls stay visible) ---------- */
+.vid { margin: 0; min-width: 0; }
+.vid__frame { position: relative; overflow: hidden; border-radius: var(--shot-radius); background: #000; aspect-ratio: var(--ar, 16 / 10); box-shadow: 0 24px 60px rgba(18, 20, 42, .16), 0 0 0 1px rgba(18, 20, 42, .07); }
+.vid__frame video { display: block; width: 100%; height: auto; margin-top: var(--crop-top, 0); }
+.vid figcaption { display: grid; gap: 4px; margin-top: 16px; }
+
+/* ---------- Placeholder for missing media ---------- */
+.ph { display: grid; place-items: center; width: 100%; min-width: 0; aspect-ratio: var(--ar, 16 / 10); padding: 24px; border: 2px dashed #c9bfe6; border-radius: var(--shot-radius); background: repeating-linear-gradient(135deg, #faf8ff 0 14px, #f4f0fd 14px 28px); color: #5d5578; text-align: center; font: 600 13px/1.5 var(--font-ui); letter-spacing: .02em; }
+.s--night .ph { border-color: var(--night-line); background: var(--night-2); color: var(--body-lt); }
+.todo { display: inline-block; margin-top: 10px; padding: 4px 10px; border-radius: 6px; background: #fff6df; color: #7a5a00; font: 600 11.5px/1.4 var(--font-ui); }
+
+/* ---------- Hidden-until-verified blocks ---------- */
+.is-hidden { display: none !important; }
+
+/* ---------- Role list ---------- */
+.worked { display: grid; grid-template-columns: minmax(0, 1fr); gap: 14px; margin-top: 28px; counter-reset: wk; }
+.worked li { position: relative; padding: 20px 22px 20px 64px; border: 1px solid var(--rule); border-radius: 14px; background: #fff; font-size: 15px; line-height: 1.6; color: var(--ink2); }
+.worked li::before { counter-increment: wk; content: "0" counter(wk); position: absolute; left: 22px; top: 20px; font: 600 13px var(--font-ui); color: var(--sky-deep); }
+.worked b { display: block; margin-bottom: 4px; color: var(--ink); font: 600 16px/1.35 var(--font-ui); }
+@media (min-width: 900px) { .worked { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+
+/* ---------- Personas: highlight the primary ones ---------- */
+.persona--primary { border-color: rgba(91, 47, 208, .45); box-shadow: inset 0 0 0 1px rgba(91, 47, 208, .18); }
+.persona__flag { margin-left: auto; padding: 3px 9px; border-radius: 999px; background: var(--mist); color: var(--sky-deep); font: 600 10px var(--font-ui); letter-spacing: .1em; text-transform: uppercase; white-space: nowrap; }
+.footnote { margin-top: 18px; font-size: 13px; line-height: 1.6; color: var(--ink3); }
+.s--night .footnote { color: #9a92ba; }
+
+/* ---------- Insights ---------- */
+.insight { padding: clamp(22px, 3vw, 32px); border-radius: 18px; background: var(--night-2); border: 1px solid var(--night-line); }
+.insight__n { display: block; font: 600 clamp(2.2rem, 4vw, 3rem)/1 var(--font-ui); letter-spacing: -.04em; color: var(--sky); }
+.insight__t { margin-top: 14px; font: 600 clamp(1.15rem, 1.8vw, 1.4rem)/1.3 var(--font-ui); letter-spacing: -.015em; color: #fff; }
+.insight p { margin-top: 10px; font-size: 14.5px; line-height: 1.65; color: var(--body-lt); }
+
+/* ---------- Cash Application sub-blocks ---------- */
+.sub { padding-top: clamp(48px, 6vw, 88px); }
+.sub:first-of-type { padding-top: clamp(24px, 3vw, 40px); }
+.sub__head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 16px; margin-bottom: 20px; }
+.sub__k { font: 600 clamp(1.6rem, 3vw, 2.2rem)/1 var(--font-ui); color: var(--sky-deep); letter-spacing: -.03em; }
+.sub__t { font: 600 clamp(1.3rem, 2.4vw, 1.85rem)/1.2 var(--font-ui); letter-spacing: -.02em; text-wrap: balance; }
+.sub .dec { margin-bottom: clamp(24px, 3vw, 36px); }
+
+/* Exception-type grid */
+.exc { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1px; margin-block: 8px clamp(24px, 3vw, 36px); border: 1px solid var(--rule); border-radius: 16px; overflow: hidden; background: var(--rule); }
+.exc li { padding: 18px 20px; background: #fff; }
+.exc b { display: flex; align-items: center; gap: 8px; font: 600 15px/1.35 var(--font-ui); color: var(--ink); }
+.exc b::before { content: ""; flex: none; width: 8px; height: 8px; border-radius: 50%; background: var(--sky-deep); }
+.exc li:first-child b::before { background: #e0702a; }
+.exc span { display: block; margin-top: 6px; padding-left: 16px; font-size: 14px; line-height: 1.55; color: var(--ink3); }
+@media (min-width: 640px) { .exc { grid-template-columns: repeat(2, minmax(0, 1fr)); } .exc li:last-child { grid-column: span 2; } /* 7 items: no empty cell */ }
+@media (min-width: 1024px) { .exc { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+
+/* Horizontal persona journeys (scroll inside their own row on small screens) */
+.journey { margin-top: 28px; }
+.journey + .journey { margin-top: 32px; }
+.journey__who { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 12px; margin-bottom: 12px; font: 600 15px var(--font-ui); }
+.journey__who span { font: 600 10.5px var(--font-ui); letter-spacing: .14em; text-transform: uppercase; color: var(--sky-deep); }
+.journey__track { display: flex; gap: 12px; overflow-x: auto; padding-bottom: 8px; scroll-snap-type: x proximity; scrollbar-width: thin; counter-reset: js; }
+.journey__step { position: relative; flex: 1 0 170px; scroll-snap-align: start; padding: 16px 16px 18px; border: 1px solid var(--rule); border-radius: 14px; background: #fff; }
+.journey__step::before { counter-increment: js; content: counter(js); display: grid; place-items: center; width: 26px; height: 26px; margin-bottom: 10px; border-radius: 50%; background: var(--mist); color: var(--sky-deep); font: 700 12px var(--font-ui); }
+.journey__step + .journey__step::after { content: "→"; position: absolute; left: -11px; top: 18px; color: var(--ink3); font: 600 13px var(--font-ui); }
+.journey__step b { display: block; font: 600 14.5px/1.35 var(--font-ui); }
+.journey__step span { display: block; margin-top: 4px; font-size: 13px; line-height: 1.5; color: var(--ink3); }
+
+/* ---------- Process timeline ---------- */
+.timeline { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; margin-top: 32px; }
+.timeline li { padding: 18px 18px 20px; border-radius: 14px; background: var(--night-2); border: 1px solid var(--night-line); }
+.timeline__n { display: block; font: 600 12px var(--font-ui); letter-spacing: .12em; color: var(--sky); }
+.timeline b { display: block; margin-top: 8px; font: 600 16px/1.3 var(--font-ui); color: #fff; }
+.timeline span { display: block; margin-top: 6px; font-size: 13.5px; line-height: 1.55; color: var(--body-lt); }
+.timeline .is-focus { border-color: rgba(255, 212, 121, .6); box-shadow: inset 0 0 0 1px rgba(255, 212, 121, .2); }
+@media (min-width: 640px) { .timeline { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (min-width: 1180px) { .timeline { grid-template-columns: repeat(6, minmax(0, 1fr)); } }
+
+/* ---------- Landing-page questions ---------- */
+.questions { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-top: 28px; }
+.questions li { padding: 18px 20px; border-radius: 14px; background: var(--mist); font: 600 clamp(1rem, 1.6vw, 1.2rem)/1.3 var(--font-ui); color: var(--ink); }
+.questions li span { display: block; margin-bottom: 6px; font: 600 11px var(--font-ui); letter-spacing: .14em; color: var(--sky-deep); }
+@media (min-width: 900px) { .questions { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+
+/* ---------- Outcomes ---------- */
+.outlist { display: grid; gap: 10px; margin-top: 16px; }
+.outlist li { position: relative; padding-left: 20px; font-size: 15px; line-height: 1.6; color: var(--ink2); }
+.outlist li::before { content: ""; position: absolute; left: 0; top: .62em; width: 8px; height: 8px; border-radius: 2px; background: var(--sky-deep); }
+.intent { margin-top: 28px; padding: 22px 24px; border: 1px dashed rgba(91, 47, 208, .45); border-radius: 16px; background: #fff; }
+.intent__k { display: inline-block; margin-bottom: 8px; padding: 3px 10px; border-radius: 999px; background: var(--mist); color: var(--sky-deep); font: 600 10.5px var(--font-ui); letter-spacing: .12em; text-transform: uppercase; }
+.milestone { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 18px; padding: 20px 24px; border-radius: 16px; background: var(--night); color: #fff; }
+.milestone b { font: 600 clamp(1.2rem, 2.2vw, 1.6rem)/1.2 var(--font-ui); letter-spacing: -.02em; }
+.milestone span { padding: 4px 12px; border-radius: 999px; background: var(--sky); color: var(--night); font: 600 11px var(--font-ui); letter-spacing: .12em; text-transform: uppercase; }

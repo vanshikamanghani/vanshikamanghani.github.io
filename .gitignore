@@ -1,0 +1,10 @@
+# Internal deployment notes: kept off the public site because they
+# list which case-study media still contains unmasked client branding.
+HANDOVER.md
+engineering-case-study/CASE_STUDY_CONTENT_AUDIT.md
+engineering-case-study/README.md
+
+# OS cruft
+Thumbs.db
+.DS_Store
+desktop.ini
