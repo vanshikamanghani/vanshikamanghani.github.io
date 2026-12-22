@@ -64,7 +64,7 @@
       <div class="container cs-bar__inner">
         <a class="cs-bar__back" href="../index.html#work"><span aria-hidden="true">←</span> Back to My work</a>
         <span class="cs-bar__title">Nexus Automotive<span class="cs-bar__sub">UX Case Study</span></span>
-      <span class="cs-bar__count"><span data-chapter-out>00</span> / 07</span>
+      <span class="cs-bar__count"><span data-chapter-out>00</span> / 06</span>
       </div>
     </div>
 
@@ -78,7 +78,7 @@
             <h1 class="title" id="cs-title" tabindex="-1">Designing Human-Centred <em>AI Engineering</em> for Nexus Automotive</h1>
             <p class="cover__lead">Human-centred AI workflows for automotive system and software engineering.</p>
             <dl class="meta">
-              <div><dt class="meta__k">My role</dt><dd class="meta__v">UX Designer — led UX for the AI-driven engineering workflows</dd></div>
+              <div><dt class="meta__k">My role</dt><dd class="meta__v">User Experience Designer — led UX for the AI-driven engineering workflows</dd></div>
               <div><dt class="meta__k">System</dt><dd class="meta__v">Nexus Automotive engineering platform</dd></div>
               <div><dt class="meta__k">Industry</dt><dd class="meta__v">Automotive system &amp; software engineering</dd></div>
               <div><dt class="meta__k">Deliverables</dt><dd class="meta__v">User journeys, interactive HTML prototypes, reusable patterns</dd></div>
@@ -95,15 +95,14 @@
               <li><a href="#roles" data-jump><span>03</span> People &amp; context</a></li>
               <li><a href="#mapping" data-jump><span>04</span> Process</a></li>
               <li><a href="#decisions" data-jump><span>05</span> Key decisions</a></li>
-              <li><a href="#solution" data-jump><span>06</span> Design solution</a></li>
-              <li><a href="#outcome" data-jump><span>07</span> Design scope</a></li>
+              <li><a href="#outcome" data-jump><span>06</span> Outcome</a></li>
             </ol>
           </nav>
         </div>
 
         <div class="hero-stack" data-reveal>
           <img class="hero-stack__main" src="assets/screenshots/lifecycle.jpg" width="2880" height="1800" alt="Project workspace showing the five-phase engineering lifecycle and the AI agents in the active phase, each with a status indicator." decoding="async" fetchpriority="high">
-          <img class="hero-stack__a" src="assets/screenshots/review-artefacts.jpg" width="2880" height="1800" alt="Artefact review screen with tabs for each generated artefact, a summary, key highlights, open items and approval actions." decoding="async">
+          <img class="hero-stack__a" src="assets/screenshots/review-traceability-crop.jpg" width="2880" height="1485" alt="Traceability matrix with coverage bars for each link type and a list of uncovered items kept open." decoding="async">
           <img class="hero-stack__b" src="assets/components/huddle-steps.jpg" width="960" height="1440" alt="Agent Huddle panel listing each execution step with a confidence score, one failed step and two waiting steps." decoding="async">
         </div>
         <p class="hero-stack__note">Screens captured from my interactive prototypes for Nexus Automotive. Personal names, emails and internal identifiers use illustrative demo data.</p>
@@ -112,7 +111,7 @@
 
     <section class="s s--white" id="intro-context" data-chapter="01" aria-labelledby="h-01">
       <div class="container">
-        <div class="s-head"><span class="s-head__label">The brief</span><span class="s-head__num">01 / 07</span></div>
+        <div class="s-head"><span class="s-head__label">The brief</span><span class="s-head__num">01 / 06</span></div>
         <div class="g2">
           <div data-reveal><h2 class="h2" id="h-01">AI can do the work. <em>Engineers stay accountable.</em></h2></div>
           <div data-reveal>
@@ -148,7 +147,7 @@
     <!-- ===================== 02 THE CHALLENGE ===================== -->
     <section class="s s--paper" id="challenge" data-chapter="02" aria-labelledby="h-02">
       <div class="container">
-        <div class="s-head"><span class="s-head__label">The challenge</span><span class="s-head__num">02 / 07</span></div>
+        <div class="s-head"><span class="s-head__label">The challenge</span><span class="s-head__num">02 / 06</span></div>
         <h2 class="h2" id="h-02" data-reveal>Make AI work <em>understandable and accountable.</em></h2>
         <div class="g3 mt-m">
           <article class="card" data-reveal><span class="card__n">01</span><h3 class="h4">Complex dependencies</h3><p class="body">Agents rely on requirements, standards, project inputs and approved upstream work.</p></article>
@@ -165,7 +164,7 @@
     <!-- ===================== 03 PEOPLE & CONTEXT ===================== -->
     <section class="s s--white" id="roles" data-chapter="03" aria-labelledby="h-03">
       <div class="container">
-        <div class="s-head"><span class="s-head__label">People &amp; context</span><span class="s-head__num">03 / 07</span></div>
+        <div class="s-head"><span class="s-head__label">People &amp; context</span><span class="s-head__num">03 / 06</span></div>
         <h2 class="h2" id="h-03" data-reveal>Different roles. <em>One connected engineering flow.</em></h2>
         <p class="lede" data-reveal>The design connects the people who create inputs, work with agent outputs and govern the platform.</p>
         <div class="g3 mt-m">
@@ -179,7 +178,7 @@
     <!-- ===================== 03 PROCESS ===================== -->
     <section class="s s--night" id="mapping" data-chapter="04" aria-labelledby="h-04">
       <div class="container">
-        <div class="s-head"><span class="s-head__label">The process</span><span class="s-head__num">04 / 07</span></div>
+        <div class="s-head"><span class="s-head__label">The process</span><span class="s-head__num">04 / 06</span></div>
         <h2 class="h2" id="h-04" data-reveal>One connected lifecycle. <em>Two deliberate human checkpoints.</em></h2>
         <p class="lede" data-reveal>Requirements &amp; safety → architecture → code generation → MIL/SIL testing → HIL integration testing.</p>
         <ol class="flow" data-reveal>
@@ -192,62 +191,118 @@
       </div>
     </section>
 
-    <!-- ===================== 05 KEY DESIGN DECISIONS ===================== -->
-    <section class="s s--paper" id="decisions" data-chapter="05" aria-labelledby="h-05">
+    <!-- ===================== 05 KEY DESIGN DECISIONS (merged decisions + solution) ===================== -->
+    <section class="s s--white" id="decisions" data-chapter="05" aria-labelledby="h-05">
       <div class="container">
-        <div class="s-head"><span class="s-head__label">Key design decisions</span><span class="s-head__num">05 / 07</span></div>
-        <h2 class="h2" id="h-05" data-reveal>Trust comes from <em>what people can inspect and control.</em></h2>
-        <div class="g3 mt-m">
-          <article class="card" data-reveal><span class="card__n">01 · Make progress legible</span><h3 class="h4">Show the agent’s work</h3><p class="body">A staged stepper and per-step confidence make sources, progress and failures visible while the agent runs.</p></article>
-          <article class="card" data-reveal><span class="card__n">02 · Keep review meaningful</span><h3 class="h4">Pause at the right moments</h3><p class="body">Validate inputs before generation; put open items and evidence in front of engineers before sign-off.</p></article>
-          <article class="card" data-reveal><span class="card__n">03 · Preserve accountability</span><h3 class="h4">Make decisions traceable</h3><p class="body">Require a reason to reject, keep gaps open rather than guessing, and connect approvals to downstream work.</p></article>
+        <div class="s-head"><span class="s-head__label">Key design decisions</span><span class="s-head__num">05 / 06</span></div>
+        <h2 class="h2" id="h-05" data-reveal>Trust comes from <em>what engineers can inspect and control.</em></h2>
+        <p class="lede" data-reveal>Four decisions shaped the workflow. Each one makes AI work visible, reviewable or traceable at the moment an engineer needs it.</p>
+        <article class="chal" aria-labelledby="dec-1">
+          <div class="chal__head" data-reveal><span class="chal__n">Decision 01</span><h3 class="chal__q" id="dec-1">Show the agent’s work while it runs.</h3></div>
+          <dl class="dec" data-reveal>
+            <div><dt>The tension</dt><dd>An agent can spend minutes on a multi-step safety analysis. A spinner tells engineers nothing about what it used or where it broke.</dd></div>
+            <div><dt>Rather than</dt><dd>A single progress indicator, with the finished document as the only thing to inspect.</dd></div>
+            <div class="dec__decision"><dt>Decision</dt><dd>A step-by-step Agent Huddle shows the sources being fetched, a confidence score for every step and the exact step that failed. A runs table lists every run with its status and confidence.</dd></div>
+            <div><dt>Why it matters</dt><dd>Engineers can judge the work before the output exists, and fix a failed input instead of rerunning blind.</dd></div>
+          </dl>
+        <div class="duo">
+          <figure class="shot" data-reveal>
+            <button class="shot__frame" type="button" data-zoom data-title="Sources in view">
+              <img src="assets/screenshots/execution-fetch.jpg" width="2880" height="1800" loading="lazy" decoding="async" alt="Agent execution screen for a hazard and operability study, listing the knowledge sources being fetched, with progress and the steps still to come.">
+              <span class="zoom-hint">View full size ↗</span>
+            </button>
+            <figcaption><span class="shot__label">Execution</span><span class="shot__title">Sources fetched, shown as they load</span></figcaption>
+          </figure>
+          <figure class="shot" data-reveal>
+            <button class="shot__frame" type="button" data-zoom data-title="Failed step, pinpointed">
+              <img src="assets/screenshots/run-huddle-error.jpg" width="2880" height="1800" loading="lazy" decoding="async" alt="Runs table with an Agent Huddle panel open: completed steps with confidence scores, one step marked as failed, and the remaining steps waiting.">
+              <span class="zoom-hint">View full size ↗</span>
+            </button>
+            <figcaption><span class="shot__label">Agent Huddle</span><span class="shot__title">Confidence per step, and the exact step that failed</span></figcaption>
+          </figure>
         </div>
+        </article>
+        <article class="chal" aria-labelledby="dec-2">
+          <div class="chal__head" data-reveal><span class="chal__n">Decision 02</span><h3 class="chal__q" id="dec-2">Check inputs before the agent generates anything.</h3></div>
+          <dl class="dec" data-reveal>
+            <div><dt>The tension</dt><dd>In safety analysis, a wrong input, such as an outdated requirement set or the wrong sensor topology, flows silently into every artefact downstream.</dd></div>
+            <div><dt>Rather than</dt><dd>Generating first, and leaving engineers to spot the problem in the output.</dd></div>
+            <div class="dec__decision"><dt>Decision</dt><dd>A validation checkpoint lists every input the agent pulled from upstream work, with its source, a download and a replace-by-upload, plus a checklist of what was validated. The source knowledge itself passes an expert review pipeline before agents can use it.</dd></div>
+            <div><dt>Why it matters</dt><dd>Correcting an input takes seconds. Correcting a generated safety analysis takes a review cycle.</dd></div>
+          </dl>
+        <div class="duo">
+          <figure class="shot" data-reveal>
+            <button class="shot__frame" type="button" data-zoom data-title="Input validation checkpoint">
+              <img src="assets/screenshots/execution-inputs.jpg" width="2880" height="1800" loading="lazy" decoding="async" alt="Inputs and validation step: each input fetched from upstream work, such as system requirements, sensor topology and vehicle architecture, with download and upload actions, and a validation checklist below.">
+              <span class="zoom-hint">View full size ↗</span>
+            </button>
+            <figcaption><span class="shot__label">Human checkpoint 1</span><span class="shot__title">Every input visible, replaceable and validated</span></figcaption>
+          </figure>
+          <figure class="shot" data-reveal>
+            <button class="shot__frame" type="button" data-zoom data-title="Knowledge review pipeline">
+              <img src="assets/screenshots/knowledge-pipeline.jpg" width="2880" height="1800" loading="lazy" decoding="async" alt="Review pipeline for source knowledge: counts awaiting review, approved and in the gold knowledge base, and documents that need attention, with actions to notify the team or fix and resubmit.">
+              <span class="zoom-hint">View full size ↗</span>
+            </button>
+            <figcaption><span class="shot__label">Grounded knowledge</span><span class="shot__title">Experts approve knowledge before agents use it</span></figcaption>
+          </figure>
+        </div>
+        </article>
+        <article class="chal" aria-labelledby="dec-3">
+          <div class="chal__head" data-reveal><span class="chal__n">Decision 03</span><h3 class="chal__q" id="dec-3">Make each review decision explicit, with a reason to reject.</h3></div>
+          <dl class="dec" data-reveal>
+            <div><dt>The tension</dt><dd>Safety artefacts need an accountable human decision, and a rejection that says nothing leaves the agent and the next reviewer guessing.</dd></div>
+            <div><dt>Rather than</dt><dd>A bare reject action, with the reasoning living in someone’s head or a side conversation.</dd></div>
+            <div class="dec__decision"><dt>Decision</dt><dd>Each artefact carries its own Reject, Upload revised and Approve actions, with its open items pinned above them. Rejecting requires a written reason.</dd></div>
+            <div><dt>Why it matters</dt><dd>Every decision explains itself to whoever picks up the work next, and stays attributable.</dd></div>
+          </dl>
+          <figure class="shot shot--wide" data-reveal>
+            <button class="shot__frame" type="button" data-zoom data-title="Reject with a reason">
+              <img src="assets/screenshots/review-reject-crop.jpg" width="2400" height="1040" loading="lazy" decoding="async" alt="Reject dialog over a hazard analysis review, with a required rejection reason; behind it, the key highlights, an open item held as ASIL pending, and the artefact’s Reject, Upload revised, Download and Approve actions.">
+              <span class="zoom-hint">View full size ↗</span>
+            </button>
+            <figcaption><span class="shot__label">Human checkpoint 2</span><span class="shot__title">Open items in view, and a reason required to reject</span></figcaption>
+          </figure>
+        </article>
+        <article class="chal" aria-labelledby="dec-4">
+          <div class="chal__head" data-reveal><span class="chal__n">Decision 04</span><h3 class="chal__q" id="dec-4">Keep gaps visible, and never let the agent fill them in.</h3></div>
+          <dl class="dec" data-reveal>
+            <div><dt>The tension</dt><dd>An AI that papers over missing links produces confident-looking safety work that is wrong.</dd></div>
+            <div><dt>Rather than</dt><dd>Hiding incomplete links, or letting the agent infer them.</dd></div>
+            <div class="dec__decision"><dt>Decision</dt><dd>The traceability matrix shows coverage for each link type and lists every uncovered item, held open until an engineer resolves it. An audit history records who changed what, and when.</dd></div>
+            <div><dt>Why it matters</dt><dd>Engineers see exactly what is still unproven, and governance can trace every change.</dd></div>
+          </dl>
+        <div class="duo">
+          <figure class="shot" data-reveal>
+            <button class="shot__frame" type="button" data-zoom data-title="Traceability and gaps">
+              <img src="assets/screenshots/review-traceability-crop.jpg" width="2880" height="1485" loading="lazy" decoding="async" alt="Traceability matrix: counts of requirements, findings, hazardous events and safety goals, coverage bars per link type, and an uncovered list noting that missing items are kept open, never invented.">
+              <span class="zoom-hint">View full size ↗</span>
+            </button>
+            <figcaption><span class="shot__label">Traceability</span><span class="shot__title">Coverage measured, gaps kept open</span></figcaption>
+          </figure>
+          <figure class="shot" data-reveal>
+            <button class="shot__frame" type="button" data-zoom data-title="Audit history">
+              <img src="assets/screenshots/audit-trail.jpg" width="2880" height="1800" loading="lazy" decoding="async" alt="Audit history table of access-governance events, with user, role, domain, reason, date and status for each event, and an export option.">
+              <span class="zoom-hint">View full size ↗</span>
+            </button>
+            <figcaption><span class="shot__label">Governance</span><span class="shot__title">Every change recorded</span></figcaption>
+          </figure>
+        </div>
+        </article>
+        <p class="solution-note" data-reveal><strong>My contribution:</strong> I translated complex, multi-agent engineering requirements into these interaction patterns and the interactive prototypes for execution, input validation, human review and traceability.</p>
       </div>
     </section>
 
-    <!-- ===================== 06 DESIGN SOLUTION ===================== -->
-    <section class="s s--white" id="solution" data-chapter="06" aria-labelledby="h-06">
+    <!-- ===================== 06 OUTCOME ===================== -->
+    <section class="s s--paper" id="outcome" data-chapter="06" aria-labelledby="h-06">
       <div class="container">
-        <div class="s-head"><span class="s-head__label">The design solution</span><span class="s-head__num">06 / 07</span></div>
-        <h2 class="h2" id="h-06" data-reveal>Make every AI action <em>visible, reviewable and reversible.</em></h2>
-        <div class="g3 mt-m">
-          <article class="card" data-reveal><span class="card__n">Execution</span><h3 class="h4">Show the work as it happens</h3><p class="body">A staged flow exposes sources, progress, confidence and failures instead of hiding agent activity.</p></article>
-          <article class="card" data-reveal><span class="card__n">Human control</span><h3 class="h4">Put review where it matters</h3><p class="body">Engineers validate inputs, inspect artefacts and open items, then approve or return work with a reason.</p></article>
-          <article class="card" data-reveal><span class="card__n">Traceability</span><h3 class="h4">Carry decisions downstream</h3><p class="body">Run history and traceability connect approved outputs to the next engineering phase.</p></article>
+        <div class="s-head"><span class="s-head__label">Outcome</span><span class="s-head__num">06 / 06</span></div>
+        <h2 class="h2" id="h-06" data-reveal>From MVP <em>to the full-scope project.</em></h2>
+        <div class="statement" data-reveal>
+          <span class="statement__k">Result</span>
+          <p>The MVP features were built, and they <em>led the client to commit to the full-scope project.</em></p>
         </div>
-        <div class="g3 mt-m">
-          <figure class="shot" data-reveal>
-            <button class="shot__frame" type="button" data-zoom data-title="Visible agent execution">
-              <img src="assets/screenshots/execution-fetch.jpg" width="2880" height="1800" loading="lazy" decoding="async" alt="Agent execution screen showing retrieved knowledge items, progress and upcoming steps.">
-              <span class="zoom-hint">View full size ↗</span>
-            </button>
-            <figcaption><span class="shot__label">Agent execution</span><span class="shot__title">Sources and progress in view</span></figcaption>
-          </figure>
-          <figure class="shot" data-reveal>
-            <button class="shot__frame" type="button" data-zoom data-title="Human artefact review">
-              <img src="assets/screenshots/review-artefacts.jpg" width="2880" height="1800" loading="lazy" decoding="async" alt="Artefact review screen showing a summary, highlights, open items and sign-off actions.">
-              <span class="zoom-hint">View full size ↗</span>
-            </button>
-            <figcaption><span class="shot__label">Engineer review</span><span class="shot__title">Evidence before approval</span></figcaption>
-          </figure>
-          <figure class="shot" data-reveal>
-            <button class="shot__frame" type="button" data-zoom data-title="Traceability matrix">
-              <img src="assets/screenshots/review-traceability.jpg" width="2880" height="1800" loading="lazy" decoding="async" alt="Traceability matrix showing coverage, uncovered items and sign-off progress.">
-              <span class="zoom-hint">View full size ↗</span>
-            </button>
-            <figcaption><span class="shot__label">Traceability</span><span class="shot__title">Gaps stay visible</span></figcaption>
-          </figure>
-        </div>
-        <p class="solution-note" data-reveal><strong>My contribution:</strong> translated complex, multi-agent engineering requirements into reusable interaction patterns and interactive prototypes for execution, human review and approvals.</p>
-      </div>
-    </section>
-
-    <!-- ===================== 05 CONTRIBUTION ===================== -->
-    <section class="s s--paper" id="outcome" data-chapter="07" aria-labelledby="h-07">
-      <div class="container">
-        <div class="s-head"><span class="s-head__label">Design scope</span><span class="s-head__num">07 / 07</span></div>
-        <h2 class="h2" id="h-07" data-reveal>A reusable model for <em>complex engineering work.</em></h2>
-        <div class="facts-row facts-row--three mt-m" data-reveal>
+        <p class="kick mt-m" data-reveal>Scope of the design</p>
+        <div class="facts-row facts-row--three" data-reveal>
           <div class="fact"><span class="fact__n">5</span><span class="fact__l">automotive lifecycle phases</span></div>
           <div class="fact"><span class="fact__n">20+</span><span class="fact__l">AI agents mapped</span></div>
           <div class="fact"><span class="fact__n">5</span><span class="fact__l">role-based prototype flows</span></div>
