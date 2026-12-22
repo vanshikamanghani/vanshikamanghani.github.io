@@ -4,11 +4,11 @@ A responsive, single-document portfolio built with HTML, CSS and vanilla JavaScr
 
 ## Preview
 
-Open this folder in VS Code and start **Live Server** from `portfolioV.html`. `index.html` forwards to the same page. The site uses relative paths and locally stored fonts, so the portfolio works without a network connection.
+Open this folder in VS Code and start **Live Server** from `index.html`. `portfolioV.html` (the old address) forwards to it. The site uses relative paths and locally stored fonts, so the portfolio works without a network connection.
 
 1. Install the **Live Server** extension (Ritwick Dey) in VS Code.
 2. `File → Open Folder…` and choose this folder.
-3. Right-click `portfolioV.html` → **Open with Live Server** (or click **Go Live** in the status bar).
+3. Right-click `index.html` → **Open with Live Server** (or click **Go Live** in the status bar).
 
 Routes:
 
@@ -18,7 +18,7 @@ Routes:
 
 ## Project files
 
-- `portfolioV.html` — all three views and navigation
+- `index.html` — all three views and navigation (`portfolioV.html` redirects here for old links)
 - `index.html` — redirects to the portfolio page for default local-server launches
 - `assets/css/main.css` — shared design system, homepage and experience styles
 - `assets/css/soulo.css` — scoped Soulo case-study styles
@@ -34,7 +34,7 @@ The hero portrait is `assets/images/profile/vanshika.jpg` (800px, square; full-s
 
 ## Adding your portrait
 
-Save the photo as `assets/images/profile/vanshika.jpg` (portrait orientation, about 4:5), then in `portfolioV.html` replace the `<div class="portrait__frame" …>…</div>` block with:
+Save the photo as `assets/images/profile/vanshika.jpg` (portrait orientation, about 4:5), then in `index.html` replace the `<div class="portrait__frame" …>…</div>` block with:
 
 ```html
 <img class="portrait__img" src="assets/images/profile/vanshika.jpg" alt="Portrait of Vanshika Manghani">
