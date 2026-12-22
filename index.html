@@ -12,6 +12,7 @@
   <link rel="stylesheet" href="assets/css/main.css">
   <link rel="stylesheet" href="assets/css/soulo.css">
   <script>document.documentElement.classList.add("js");</script>
+  <script>try{if(sessionStorage.getItem("vm-curtain")==="1"&&!matchMedia("(prefers-reduced-motion: reduce)").matches)document.documentElement.classList.add("curtain-in")}catch(e){}</script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -106,7 +107,7 @@
 
           <aside class="hero__aside" aria-label="Profile">
             <figure class="portrait">
-              <img class="portrait__img" src="assets/images/profile/vanshika.jpg" width="800" height="800" alt="Illustrated portrait of Vanshika Manghani smiling, surrounded by stickers of a thought bubble, an aeroplane, a latte and a sunflower." decoding="async" fetchpriority="high">
+              <img class="portrait__img" src="assets/images/profile/vanshika.jpg" width="1000" height="1000" alt="Illustrated portrait of Vanshika Manghani smiling, surrounded by stickers of a thought bubble, an aeroplane, a latte and a sunflower." decoding="async" fetchpriority="high">
               <figcaption class="portrait__caption">Vanshika Manghani</figcaption>
             </figure>
             <svg class="badge" viewBox="0 0 200 200" aria-hidden="true" focusable="false">
@@ -125,10 +126,54 @@
         </div>
       </section>
 
-      <!-- B. MY WORK (placed right after the hero) -->
+      <!-- B. MARQUEE -->
+      <div class="marquee" role="region" aria-label="Focus areas">
+        <p class="sr-only">Product thinking, enterprise UX, AI experiences, UX research, interaction design, brand and business.</p>
+        <div class="marquee__band marquee__band--yellow" aria-hidden="true">
+          <div class="marquee__track" data-marquee>
+            <span class="marquee__group">PRODUCT THINKING <i>✳</i> ENTERPRISE UX <i>✳</i> AI EXPERIENCES <i>✳</i> UX RESEARCH <i>✳</i> INTERACTION DESIGN <i>✳</i> BRAND &amp; BUSINESS <i>✳</i></span>
+            <span class="marquee__group">PRODUCT THINKING <i>✳</i> ENTERPRISE UX <i>✳</i> AI EXPERIENCES <i>✳</i> UX RESEARCH <i>✳</i> INTERACTION DESIGN <i>✳</i> BRAND &amp; BUSINESS <i>✳</i></span>
+          </div>
+        </div>
+        <div class="marquee__band marquee__band--outline" aria-hidden="true">
+          <div class="marquee__track marquee__track--reverse" data-marquee>
+            <span class="marquee__group">BRAND &amp; BUSINESS <i>●</i> INTERACTION DESIGN <i>●</i> UX RESEARCH <i>●</i> AI EXPERIENCES <i>●</i> ENTERPRISE UX <i>●</i> PRODUCT THINKING <i>●</i></span>
+            <span class="marquee__group">BRAND &amp; BUSINESS <i>●</i> INTERACTION DESIGN <i>●</i> UX RESEARCH <i>●</i> AI EXPERIENCES <i>●</i> ENTERPRISE UX <i>●</i> PRODUCT THINKING <i>●</i></span>
+          </div>
+        </div>
+      </div>
+
+      <!-- C. ABOUT INTRODUCTION -->
+      <section class="section section--paper about" id="about" aria-labelledby="about-title">
+        <div class="container">
+          <div class="kicker" data-reveal><span>(01)</span><span>About</span><span class="kicker__end">Design × Business</span></div>
+          <div class="about__grid">
+            <div class="about__head fit">
+              <h2 class="display about__title" id="about-title" data-split>
+                <span class="line"><span class="line__inner">CURIOUS BY</span></span>
+                <span class="line"><span class="line__inner">NATURE.</span></span>
+                <span class="line"><span class="line__inner"><span class="hl hl--blue">THOUGHTFUL</span></span></span>
+                <span class="line"><span class="line__inner">BY DESIGN.</span></span>
+              </h2>
+              <p class="hand-note about__note" aria-hidden="true">business brain, designer’s eye ↗</p>
+            </div>
+            <div class="about__copy" data-reveal>
+              <p class="lede">I came to product design through business — running brand development, e-commerce and operations for a fashion label — before completing a Master’s in Design Management.</p>
+              <p>That mix shapes how I work. I look at what people need, what the business is trying to achieve and what a team can realistically build, then design the experience where those three meet.</p>
+              <dl class="facts">
+                <div class="facts__row"><dt>M.Des</dt><dd>Design Management, MIT Institute of Design</dd></div>
+                <div class="facts__row"><dt>BBA</dt><dd>Business Administration, VNSGU</dd></div>
+              </dl>
+              <a class="link-arrow" href="#experience">Where I’ve been <span class="link-arrow__icon" aria-hidden="true">→</span></a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- D. MY WORK -->
       <section class="section section--dark work" id="work" aria-labelledby="work-title">
         <div class="container">
-          <div class="kicker kicker--dark" data-reveal><span>(01)</span><span>Projects</span><span class="kicker__end">01 — 04</span></div>
+          <div class="kicker kicker--dark" data-reveal><span>(02)</span><span>Projects</span><span class="kicker__end">01 — 04</span></div>
           <div class="work__head fit">
             <h2 class="display work__title" id="work-title" data-split>
               <span class="line"><span class="line__inner">MY WORK</span></span>
@@ -137,7 +182,27 @@
           </div>
 
           <div class="work-grid">
-            <!-- 01 — Soulo (featured, clickable) -->
+            <!-- 01 — Nexus Automotive AI engineering workflows (featured) -->
+            <a class="work-card work-card--ai" href="engineering-case-study/Automotive.html" aria-labelledby="work-ai-title" data-cursor="View">
+              <div class="work-card__visual automotive-cover" aria-hidden="true">
+                <img class="automotive-cover__art" src="assets/images/automotive/car-wireframe.svg" alt="" loading="lazy" decoding="async">
+                <div class="automotive-cover__top"><span>CASE STUDY · 01</span><span>NEXUS / AUTO</span></div>
+                <div class="automotive-cover__title">Human-led<br><em>AI engineering</em></div>
+                <div class="automotive-cover__bottom"><span>Connected vehicle systems</span><span>↗</span></div>
+              </div>
+              <div class="work-card__body">
+                <div class="work-card__top">
+                  <span class="work-card__num">01</span>
+                  <span class="tag tag--blue">Case study</span>
+                </div>
+                <p class="work-card__cat">Nexus Automotive · AI Product Design · Enterprise UX</p>
+                <h3 class="work-card__title" id="work-ai-title">Human-centred AI engineering for Nexus Automotive.</h3>
+                <p class="work-card__desc">A connected vehicle engineering workflow where AI agents prepare the work and engineers validate, correct and approve it.</p>
+                <span class="work-card__cta">View case study <span class="work-card__arrow" aria-hidden="true">→</span></span>
+              </div>
+            </a>
+
+            <!-- 02 — Soulo -->
             <a class="work-card work-card--soulo" href="#soulo" data-cursor="View">
               <div class="work-card__visual soulo-thumb">
                 <span class="soulo-thumb__orb" aria-hidden="true"></span>
@@ -147,32 +212,12 @@
               </div>
               <div class="work-card__body">
                 <div class="work-card__top">
-                  <span class="work-card__num">01</span>
+                  <span class="work-card__num">02</span>
                   <span class="tag tag--green">Case study</span>
                 </div>
                 <p class="work-card__cat">UX Research · Digital Wellbeing · Product Design</p>
                 <h3 class="work-card__title">Soulo – A spirit that grows when you go outside.</h3>
                 <p class="work-card__desc">A research-led digital wellbeing concept exploring how connected devices and meaningful moments of movement can encourage healthier everyday behaviours.</p>
-                <span class="work-card__cta">View case study <span class="work-card__arrow" aria-hidden="true">→</span></span>
-              </div>
-            </a>
-
-            <!-- 02 — Nexus Automotive AI engineering workflows -->
-            <a class="work-card work-card--ai" href="engineering-case-study/Automotive.html" aria-labelledby="work-ai-title" data-cursor="View">
-              <div class="work-card__visual automotive-cover" aria-hidden="true">
-                <img class="automotive-cover__art" src="assets/images/automotive/car-wireframe.svg" alt="" loading="lazy" decoding="async">
-                <div class="automotive-cover__top"><span>CASE STUDY · 02</span><span>NEXUS / AUTO</span></div>
-                <div class="automotive-cover__title">Human-led<br><em>AI engineering</em></div>
-                <div class="automotive-cover__bottom"><span>Connected vehicle systems</span><span>↗</span></div>
-              </div>
-              <div class="work-card__body">
-                <div class="work-card__top">
-                  <span class="work-card__num">02</span>
-                  <span class="tag tag--blue">Case study</span>
-                </div>
-                <p class="work-card__cat">Nexus Automotive · AI Product Design · Enterprise UX</p>
-                <h3 class="work-card__title" id="work-ai-title">Human-centred AI engineering for Nexus Automotive.</h3>
-                <p class="work-card__desc">A connected vehicle engineering workflow where AI agents prepare the work and engineers validate, correct and approve it.</p>
                 <span class="work-card__cta">View case study <span class="work-card__arrow" aria-hidden="true">→</span></span>
               </div>
             </a>
@@ -214,50 +259,6 @@
                 <span class="work-card__cta">View case study <span class="work-card__arrow" aria-hidden="true">→</span></span>
               </div>
             </a>
-          </div>
-        </div>
-      </section>
-
-      <!-- C. MARQUEE -->
-      <div class="marquee" role="region" aria-label="Focus areas">
-        <p class="sr-only">Product thinking, enterprise UX, AI experiences, UX research, interaction design, brand and business.</p>
-        <div class="marquee__band marquee__band--yellow" aria-hidden="true">
-          <div class="marquee__track" data-marquee>
-            <span class="marquee__group">PRODUCT THINKING <i>✳</i> ENTERPRISE UX <i>✳</i> AI EXPERIENCES <i>✳</i> UX RESEARCH <i>✳</i> INTERACTION DESIGN <i>✳</i> BRAND &amp; BUSINESS <i>✳</i></span>
-            <span class="marquee__group">PRODUCT THINKING <i>✳</i> ENTERPRISE UX <i>✳</i> AI EXPERIENCES <i>✳</i> UX RESEARCH <i>✳</i> INTERACTION DESIGN <i>✳</i> BRAND &amp; BUSINESS <i>✳</i></span>
-          </div>
-        </div>
-        <div class="marquee__band marquee__band--outline" aria-hidden="true">
-          <div class="marquee__track marquee__track--reverse" data-marquee>
-            <span class="marquee__group">BRAND &amp; BUSINESS <i>●</i> INTERACTION DESIGN <i>●</i> UX RESEARCH <i>●</i> AI EXPERIENCES <i>●</i> ENTERPRISE UX <i>●</i> PRODUCT THINKING <i>●</i></span>
-            <span class="marquee__group">BRAND &amp; BUSINESS <i>●</i> INTERACTION DESIGN <i>●</i> UX RESEARCH <i>●</i> AI EXPERIENCES <i>●</i> ENTERPRISE UX <i>●</i> PRODUCT THINKING <i>●</i></span>
-          </div>
-        </div>
-      </div>
-
-      <!-- D. ABOUT INTRODUCTION -->
-      <section class="section section--paper about" id="about" aria-labelledby="about-title">
-        <div class="container">
-          <div class="kicker" data-reveal><span>(02)</span><span>About</span><span class="kicker__end">Design × Business</span></div>
-          <div class="about__grid">
-            <div class="about__head fit">
-              <h2 class="display about__title" id="about-title" data-split>
-                <span class="line"><span class="line__inner">CURIOUS BY</span></span>
-                <span class="line"><span class="line__inner">NATURE.</span></span>
-                <span class="line"><span class="line__inner"><span class="hl hl--blue">THOUGHTFUL</span></span></span>
-                <span class="line"><span class="line__inner">BY DESIGN.</span></span>
-              </h2>
-              <p class="hand-note about__note" aria-hidden="true">business brain, designer’s eye ↗</p>
-            </div>
-            <div class="about__copy" data-reveal>
-              <p class="lede">I came to product design through business — running brand development, e-commerce and operations for a fashion label — before completing a Master’s in Design Management.</p>
-              <p>That mix shapes how I work. I look at what people need, what the business is trying to achieve and what a team can realistically build, then design the experience where those three meet.</p>
-              <dl class="facts">
-                <div class="facts__row"><dt>M.Des</dt><dd>Design Management, MIT Institute of Design</dd></div>
-                <div class="facts__row"><dt>BBA</dt><dd>Business Administration, VNSGU</dd></div>
-              </dl>
-              <a class="link-arrow" href="#experience">Where I’ve been <span class="link-arrow__icon" aria-hidden="true">→</span></a>
-            </div>
           </div>
         </div>
       </section>
@@ -449,9 +450,10 @@
                   <li>Contributed to a <strong>30% increase in sales</strong> and successful new product launches, and reduced product returns by <strong>20%</strong> by optimising e-commerce sales and operations.</li>
                   <li>Coordinated operations from manufacturing to post-sales, reducing lead times by <strong>15%</strong> and increasing customer satisfaction by <strong>20%</strong>.</li>
                   <li>Built relationships with 15+ designers, retaining 95% of key clients, and executed five large-scale exhibitions across tier-2 cities.</li>
+                  <li>Shaped the brand’s positioning and social campaigns, and directed product shoots end to end: moodboards with the designers, shoot concepts and setups, styling, art direction and product photography for collections such as VIVIDO’21 and Vakantiees.</li>
                 </ul>
                 <ul class="chips chips--sm">
-                  <li>Business Operations</li><li>Brand Development</li><li>E-commerce</li><li>Customer Experience</li>
+                  <li>Business Operations</li><li>Brand Development</li><li>Product Shoot Direction</li><li>E-commerce</li><li>Customer Experience</li>
                 </ul>
               </div>
             </li>
@@ -768,7 +770,7 @@
       <div class="soulo-end">
         <div class="container soulo-end__inner">
           <a class="soulo-end__back" href="#work"><span aria-hidden="true">←</span> Back to My work</a>
-          <a class="soulo-end__next" href="engineering-case-study/Automotive.html">Next: Nexus Automotive case study <span aria-hidden="true">→</span></a>
+          <a class="soulo-end__next" href="synops-case-study/SynOps.html">Next: SynOps 2.0 case study <span aria-hidden="true">→</span></a>
         </div>
       </div>
     </div>
@@ -802,5 +804,6 @@
   <script src="assets/js/navigation.js" defer></script>
   <script src="assets/js/animations.js" defer></script>
   <script src="assets/js/main.js" defer></script>
+  <script src="assets/js/page-transition.js" defer></script>
 </body>
 </html>

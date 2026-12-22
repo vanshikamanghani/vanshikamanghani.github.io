@@ -205,6 +205,9 @@ main:focus { outline: none; }
 .view-curtain > span { position: absolute; inset: 0; transform: translateY(100%); }
 .view-curtain > span:first-child { background: var(--pink); }
 .view-curtain > span:last-child { background: var(--yellow); }
+/* Arriving from another page: start covered, page-transition.js lifts it */
+.curtain-in .view-curtain { visibility: visible; }
+.curtain-in .view-curtain > span { transform: none; }
 
 .cursor {
   position: fixed; z-index: 100; top: 0; left: 0;
@@ -381,7 +384,7 @@ main:focus { outline: none; }
   object-fit: cover;
 }
 /* Real photo: square so the corner stickers in the artwork aren't cropped */
-.portrait__img { aspect-ratio: 1 / 1; height: auto; background: #fbfaf7; object-fit: cover; object-position: center; }
+.portrait__img { aspect-ratio: 1 / 1; height: auto; background: #f6efe7; object-fit: cover; object-position: center; }
 .portrait__mono { position: absolute; bottom: 10%; font: 400 clamp(3rem, 7vw, 5rem)/1 var(--font-display); letter-spacing: -.06em; color: rgba(239, 239, 236, .12); }
 .portrait__shape { position: absolute; }
 .portrait__shape--pink { width: 26%; aspect-ratio: 1; border-radius: 50%; background: var(--pink); left: 10%; top: 14%; animation: bob 6s ease-in-out infinite; }
@@ -572,15 +575,16 @@ main:focus { outline: none; }
 
 @media (min-width: 640px) {
   .work-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .work-card--soulo, .work-card--brand { grid-column: 1 / -1; }
-  .work-card--soulo .work-card__visual, .work-card--brand .work-card__visual { aspect-ratio: 16 / 9; }
+  .work-card--ai, .work-card--brand { grid-column: 1 / -1; }
+  .work-card--ai .work-card__visual, .work-card--brand .work-card__visual { aspect-ratio: 16 / 9; }
 }
 @media (min-width: 1024px) {
-  .work-card--soulo { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); }
-  .work-card--soulo .work-card__visual { aspect-ratio: auto; min-height: 440px; }
-  .work-card--soulo .work-card__body { padding: clamp(24px, 3vw, 44px); }
-  .work-card--soulo .work-card__title { font-size: clamp(1.9rem, 3vw, 2.9rem); }
-  .work-card--soulo .work-card__desc { font-size: 1.08rem; }
+  /* Featured first card: Nexus Automotive */
+  .work-card--ai { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); }
+  .work-card--ai .work-card__visual { aspect-ratio: auto; min-height: 440px; }
+  .work-card--ai .work-card__body { padding: clamp(24px, 3vw, 44px); }
+  .work-card--ai .work-card__title { font-size: clamp(1.9rem, 3vw, 2.9rem); }
+  .work-card--ai .work-card__desc { font-size: 1.08rem; }
   /* Brand card mirrors Soulo: copy left, imagery right */
   .work-card--brand { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.35fr); }
   .work-card--brand .work-card__visual { grid-column: 2; grid-row: 1; aspect-ratio: auto; min-height: 440px; }

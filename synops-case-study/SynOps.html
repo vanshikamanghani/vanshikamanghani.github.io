@@ -15,8 +15,10 @@
   <link rel="stylesheet" href="assets/css/case-study.css">
   <link rel="stylesheet" href="assets/css/synops.css">
   <script>document.documentElement.classList.add("js");</script>
+  <script>try{if(sessionStorage.getItem("vm-curtain")==="1"&&!matchMedia("(prefers-reduced-motion: reduce)").matches)document.documentElement.classList.add("curtain-in")}catch(e){}</script>
 </head>
 <body>
+  <div class="view-curtain" aria-hidden="true"><span></span><span></span></div>
   <a class="skip-link" href="#main">Skip to content</a>
   <div class="scroll-progress" aria-hidden="true"><span class="scroll-progress__bar"></span></div>
 
@@ -625,5 +627,6 @@
   </div>
 
   <script src="assets/js/case-study.js" defer></script>
+  <script src="assets/js/page-transition.js" defer></script>
 </body>
 </html>

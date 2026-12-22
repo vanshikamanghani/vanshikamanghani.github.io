@@ -204,6 +204,9 @@ main:focus { outline: none; }
 .view-curtain > span { position: absolute; inset: 0; transform: translateY(100%); }
 .view-curtain > span:first-child { background: var(--pink); }
 .view-curtain > span:last-child { background: var(--yellow); }
+/* Arriving from another page: start covered, page-transition.js lifts it */
+.curtain-in .view-curtain { visibility: visible; }
+.curtain-in .view-curtain > span { transform: none; }
 
 .cursor {
   position: fixed; z-index: 100; top: 0; left: 0;
