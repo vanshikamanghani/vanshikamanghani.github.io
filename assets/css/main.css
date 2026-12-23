@@ -327,7 +327,7 @@ main:focus { outline: none; }
    HOME — A. HERO
    ========================================================================= */
 .hero { position: relative; background: var(--black); padding-block: clamp(36px, 6vw, 88px) 28px; }
-.hero__grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 48px; }
+.hero__grid { position: relative; display: grid; grid-template-columns: minmax(0, 1fr); gap: 48px; }
 .hero__main { container-type: inline-size; min-width: 0; }
 
 .hero__eyebrow {
@@ -370,8 +370,14 @@ main:focus { outline: none; }
 .status-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--green); box-shadow: 0 0 0 0 rgba(155, 207, 120, .6); animation: ping 2.2s ease-out infinite; }
 .hero__clock { font-variant-numeric: tabular-nums; color: #cfcec9; }
 
-/* Spinning badge (sits on the About portrait) */
+/* Spinning badge, top right of the hero */
 .badge { position: absolute; z-index: 2; width: clamp(84px, 11vw, 124px); pointer-events: none; }
+.hero__badge { top: 0; right: 0; width: clamp(72px, 11vw, 150px); }
+/* Below 1100px the badge shares the top line with the eyebrow: keep them apart */
+@media (max-width: 1099px) {
+  .hero__badge { top: -10px; width: clamp(64px, 12vw, 110px); }
+  .hero__eyebrow { padding-right: calc(clamp(64px, 12vw, 110px) + 12px); }
+}
 .badge__bg { fill: var(--yellow); }
 .badge__text { font: 700 15.5px var(--font-ui); letter-spacing: .06em; fill: var(--black); }
 .badge__spin { transform-origin: 100px 100px; animation: spin 18s linear infinite; }
@@ -391,8 +397,12 @@ main:focus { outline: none; }
 }
 @media (min-width: 1100px) {
   .hero { min-height: calc(100svh - var(--header-h)); display: flex; flex-direction: column; }
-  .hero__grid { flex: 1; grid-template-columns: minmax(0, 1fr) minmax(220px, 27%); align-items: center; gap: clamp(32px, 4vw, 72px); }
-  .hero__meta { grid-template-columns: minmax(0, 1fr); }
+  .hero__grid { flex: 1; align-items: center; }
+  /* The hero now spans the full width (the portrait moved to About). The
+     headline keeps the size it had in its old ~69% column: 13cqi x .686. */
+  .hero__title { font-size: clamp(2rem, 8.92cqi, 10rem); }
+  .hero__meta { grid-template-columns: minmax(0, 1fr) auto; }
+  .hero__actions { justify-self: end; }
 }
 @media (min-width: 1280px) {
   .hero__meta { grid-template-columns: minmax(0, 1fr) auto; }
@@ -443,13 +453,12 @@ main:focus { outline: none; }
   -webkit-mask-image: linear-gradient(to bottom, #000 88%, transparent 100%);
           mask-image: linear-gradient(to bottom, #000 88%, transparent 100%);
 }
-.about__portrait .badge { top: 2%; right: -8%; }
 .about__me { position: absolute; left: -4%; bottom: 12%; color: var(--pink); transform: rotate(-8deg); }
 .about__me-arrow { position: absolute; left: 14%; bottom: 20%; width: 52px; transform: rotate(-30deg); overflow: visible; }
 .about__me-arrow path { fill: none; stroke: var(--pink); stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
-@media (max-width: 639px) { .about__portrait .badge { right: -2%; } .about__me { left: 0; } }
+@media (max-width: 639px) { .about__me { left: 0; } }
 @media (min-width: 900px) {
-  .about__grid { grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: clamp(40px, 6vw, 96px); align-items: center; }
+  .about__grid { grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: clamp(40px, 6vw, 96px); align-items: end; }
 }
 
 /* =========================================================================
