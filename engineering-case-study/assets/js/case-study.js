@@ -88,6 +88,14 @@
   menuButton?.addEventListener("click", () => (menu.hidden ? openMenu() : closeMenu()));
   menu?.querySelector("[data-menu-close]")?.addEventListener("click", closeMenu);
 
+  /* ---------- Phone crops: alt text follows the image shown ---------- */
+  const phoneCrop = window.matchMedia("(max-width: 639px)");
+  const crops = [...document.querySelectorAll("img[data-alt-phone]")];
+  crops.forEach((img) => { img.dataset.altFull = img.alt; });
+  const syncAlt = () => crops.forEach((img) => { img.alt = phoneCrop.matches ? img.dataset.altPhone : img.dataset.altFull; });
+  phoneCrop.addEventListener?.("change", syncAlt);
+  syncAlt();
+
   /* ---------- Lightbox for screenshots ---------- */
   const lb = document.querySelector(".lightbox");
   const lbImg = lb?.querySelector("img");
@@ -99,9 +107,10 @@
     const img = trigger.querySelector("img");
     lastTrigger = trigger;
     lbImg.src = trigger.dataset.full || img.currentSrc || img.src;
-    lbImg.alt = img.alt;
+    const alt = img.dataset.altFull || img.alt; // the lightbox always shows the full screen
+    lbImg.alt = alt;
     lbTitle.textContent = trigger.dataset.title || "Screen";
-    lbCap.textContent = img.alt;
+    lbCap.textContent = alt;
     lb.hidden = false;
     root.classList.add("lb-open");
     lb.querySelector(".lightbox__close").focus();

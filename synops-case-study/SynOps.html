@@ -43,10 +43,13 @@
           <li><a class="nav-link" href="../index.html#experience">Experience</a></li>
         </ul>
       </nav>
-      <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-menu">
-        <span class="menu-button__label">Menu</span>
-        <span class="menu-button__icon" aria-hidden="true"><i></i><i></i></span>
-      </button>
+      <div class="site-header__actions">
+        <a class="nav-link nav-link--resume" href="../assets/resume/Vanshika_Manghani_CV.pdf" download="Vanshika_Manghani_CV.pdf">Resume <span class="nav-link__icon" aria-hidden="true">↓</span></a>
+        <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-menu">
+          <span class="menu-button__label">Menu</span>
+          <span class="menu-button__icon" aria-hidden="true"><i></i><i></i></span>
+        </button>
+      </div>
     </div>
   </header>
 
@@ -62,6 +65,7 @@
           <li><a href="../index.html#work" aria-current="page"><span class="menu-list__num">02</span><span class="menu-list__text">My work</span></a></li>
           <li><a href="../index.html#experience"><span class="menu-list__num">03</span><span class="menu-list__text">Experience</span></a></li>
           <li><a href="../index.html#contact"><span class="menu-list__num">04</span><span class="menu-list__text">Contact</span></a></li>
+          <li><a href="../assets/resume/Vanshika_Manghani_CV.pdf" download="Vanshika_Manghani_CV.pdf"><span class="menu-list__num">05</span><span class="menu-list__text">Resume</span></a></li>
         </ol>
       </nav>
       <div class="menu-overlay__foot">
@@ -90,10 +94,11 @@
             <span class="eyebrow">Enterprise UX · Finance &amp; Accounting · AI-enabled operations</span>
             <h1 class="title" id="cs-title" tabindex="-1">SynOps 2.0: Designing for <em>Intelligent Enterprise Operations</em></h1>
             <p class="cover__lead">Persona-driven workflows for Cash Application, workflow monitoring, and scalable components in an AI-enabled operations platform.</p>
-            <!-- Summary: one <div> per row; add a Team or Timeline row the same way -->
+            <!-- Summary: one <div> per row; add a Team row the same way -->
             <dl class="brief">
               <div><dt>Problem</dt><dd>Operations ran on disconnected systems and manual checks, and every role saw the same dense screens.</dd></div>
               <div><dt>My role</dt><dd>User Experience Designer, part of the design team</dd></div>
+              <div><dt>Timeline</dt><dd>1 year</dd></div>
               <div><dt>Outcome</dt><dd>Live and in use</dd></div>
             </dl>
             <ul class="pills" aria-label="Disciplines and tools">
@@ -265,11 +270,24 @@
         </dl>
         <div class="g2 mt-m">
           <figure class="shot" data-reveal>
-            <button class="shot__frame" type="button" data-zoom data-title="3-way matching">
-              <img src="assets/screens/three-way-matching.png" width="1440" height="900" loading="lazy" decoding="async" alt="Statement detail marked Ready for Validation with a 3-way match: a summary row with amount, matching type, match count, variance and matched total, and two tables below comparing open AR invoices with remittance advice lines. Report Issue, Edit and Post actions sit top right.">
+            <button class="shot__frame" type="button" data-zoom data-full="assets/screens/three-way-matching.png" data-title="3-way matching">
+              <picture>
+                <source media="(max-width: 639px)" srcset="assets/screens/phone/three-way-matching.webp" width="402" height="200" type="image/webp">
+                <img src="assets/screens/three-way-matching.png" width="1440" height="900" loading="lazy" decoding="async" data-alt-phone="Close-up of a matched statement: variance 0.00, allocated variance 0.00 and a matched total of EUR 7,387.52, with Report Issue, Edit and Post buttons above." alt="Statement detail marked Ready for Validation with a 3-way match: a summary row with amount, matching type, match count, variance and matched total, and two tables below comparing open AR invoices with remittance advice lines. Report Issue, Edit and Post actions sit top right.">
+              </picture>
+              <span class="mark mark--phone" style="--x: 22.5%; --y: 75%" aria-hidden="true">1</span>
+              <span class="mark mark--phone" style="--x: 63%; --y: 75%" aria-hidden="true">2</span>
+              <span class="mark mark--phone" style="--x: 31%; --y: 15%" aria-hidden="true">3</span>
               <span class="zoom-hint">View full size ↗</span>
             </button>
-            <figcaption><span class="shot__label">3-way matching</span><span class="shot__title">Open AR and remittance advice side by side</span></figcaption>
+            <figcaption><span class="shot__label">3-way matching</span><span class="shot__title">Match summary, with open AR and remittance advice below</span>
+              <span class="shot__more">Close-up. Tap the image for the full screen.</span>
+              <ol class="legend legend--phone">
+                <li><span><b>Variance</b> reads 0.00 for this match.</span></li>
+                <li><span><b>Matched total</b> sits in the same row.</span></li>
+                <li><span><b>Report Issue, Edit or Post:</b> the next step is the analyst’s choice.</span></li>
+              </ol>
+            </figcaption>
           </figure>
           <figure class="shot" data-reveal>
             <button class="shot__frame" type="button" data-zoom data-title="2-way matching">
@@ -293,26 +311,59 @@
           <div><dt>Why it matters</dt><dd>People resolve the exception in context instead of rebuilding the story from several systems.</dd></div>
         </dl>
         <figure class="shot mt-m" data-reveal>
-          <button class="shot__frame" type="button" data-zoom data-title="Partial payment and variance allocation">
-            <img src="assets/screens/partial-payment-variance.png" width="1441" height="900" loading="lazy" decoding="async" alt="Statement marked Partial Payment in edit mode: editable open AR and remittance advice tables side by side, and a Variance Allocation row below with customer number, variance amount, deduction reason, reason category and reason code fields.">
+          <button class="shot__frame" type="button" data-zoom data-full="assets/screens/partial-payment-variance.png" data-title="Partial payment and variance allocation">
+            <picture>
+              <source media="(max-width: 639px)" srcset="assets/screens/phone/partial-payment.webp" width="354" height="122" type="image/webp">
+              <img src="assets/screens/partial-payment-variance.png" width="1441" height="900" loading="lazy" decoding="async" data-alt-phone="Close-up of the variance allocation row: a variance amount of 100.00 and an empty deduction reason description field." alt="Statement marked Partial Payment in edit mode: editable open AR and remittance advice tables side by side, and a Variance Allocation row below with customer number, variance amount, deduction reason, reason category and reason code fields.">
+            </picture>
+            <span class="mark mark--phone" style="--x: 41%; --y: 63%" aria-hidden="true">1</span>
+            <span class="mark mark--phone" style="--x: 92%; --y: 63%" aria-hidden="true">2</span>
             <span class="zoom-hint">View full size ↗</span>
           </button>
-          <figcaption><span class="shot__label">Partial payment</span><span class="shot__title">Allocate the variance with a reason, then post</span></figcaption>
+          <figcaption><span class="shot__label">Partial payment</span><span class="shot__title">Allocate the variance with a reason, then post</span>
+            <span class="shot__more">Close-up. Tap the image for the full screen.</span>
+            <ol class="legend legend--phone">
+              <li><span><b>Variance amount</b> has its own editable field.</span></li>
+              <li><span><b>The reason</b> is entered beside it.</span></li>
+            </ol>
+          </figcaption>
         </figure>
         <div class="g2 mt-m">
           <figure class="shot" data-reveal>
-            <button class="shot__frame" type="button" data-zoom data-title="Agentic failure summary">
-              <img src="assets/screens/customer-ai-recommendation.png" width="1440" height="900" loading="lazy" decoding="async" alt="Customer account view with an Agentic Failure Summary banner explaining that the agent couldn’t follow the collection strategy, links to customer logs and the agent huddle, and an Accept action; below are cards for outstanding, overdue, disputes, promises and unallocated cash, and ageing buckets.">
+            <button class="shot__frame" type="button" data-zoom data-full="assets/screens/customer-ai-recommendation.png" data-title="Agentic failure summary">
+              <picture>
+                <source media="(max-width: 639px)" srcset="assets/screens/phone/agentic-failure.webp" width="376" height="186" type="image/webp">
+                <img src="assets/screens/customer-ai-recommendation.png" width="1440" height="900" loading="lazy" decoding="async" data-alt-phone="Close-up of a customer account, ForceTen, marked Open, with an Agentic Failure Summary banner: Agent is unable to follow the collection strategy." alt="Customer account view with an Agentic Failure Summary banner explaining that the agent couldn’t follow the collection strategy, links to customer logs and the agent huddle, and an Accept action; below are cards for outstanding, overdue, disputes, promises and unallocated cash, and ageing buckets.">
+              </picture>
+              <span class="mark mark--phone" style="--x: 70%; --y: 63%" aria-hidden="true">1</span>
               <span class="zoom-hint">View full size ↗</span>
             </button>
-            <figcaption><span class="shot__label">Agentic failure · account view</span><span class="shot__title">Say what failed and where to look</span></figcaption>
+            <figcaption><span class="shot__label">Agentic failure · account view</span><span class="shot__title">Say what failed and where to look</span>
+              <span class="shot__more">Close-up. Tap the image for the full screen.</span>
+              <ol class="legend legend--phone">
+                <li><span><b>The banner</b> says what failed: the agent can’t follow the collection strategy.</span></li>
+              </ol>
+            </figcaption>
           </figure>
           <figure class="shot" data-reveal>
-            <button class="shot__frame" type="button" data-zoom data-title="Recording the human decision">
-              <img src="assets/screens/agent-fallout.jpg" width="2880" height="1800" loading="lazy" decoding="async" alt="Dialog titled Add Comment for Agentic Failure: it confirms the chosen response, Email follow up, shows the fallout scenario, Agent is unable to follow collection strategy, and has a comments field with Clear and Submit buttons.">
+            <button class="shot__frame" type="button" data-zoom data-full="assets/screens/agent-fallout.jpg" data-title="Recording the human decision">
+              <picture>
+                <source media="(max-width: 639px)" srcset="assets/screens/phone/agent-decision.webp" width="704" height="736" type="image/webp">
+                <img src="assets/screens/agent-fallout.jpg" width="2880" height="1800" loading="lazy" decoding="async" data-alt-phone="Close-up of the Add Comment for Agentic Failure dialog: the chosen response, Email follow up; the scenario, Agent is unable to follow collection strategy; and the comment, We will proceed with emails as follow up action." alt="Dialog titled Add Comment for Agentic Failure: it confirms the chosen response, Email follow up, shows the fallout scenario, Agent is unable to follow collection strategy, and has a comments field with Clear and Submit buttons.">
+              </picture>
+              <span class="mark mark--phone" style="--x: 84%; --y: 39.6%" aria-hidden="true">1</span>
+              <span class="mark mark--phone" style="--x: 53%; --y: 56%" aria-hidden="true">2</span>
+              <span class="mark mark--phone" style="--x: 31%; --y: 81%" aria-hidden="true">3</span>
               <span class="zoom-hint">View full size ↗</span>
             </button>
-            <figcaption><span class="shot__label">Agentic failure · decision</span><span class="shot__title">The person’s choice is recorded so the agent can learn from it</span></figcaption>
+            <figcaption><span class="shot__label">Agentic failure · decision</span><span class="shot__title">The person’s choice is recorded so the agent can learn from it</span>
+              <span class="shot__more">Close-up. Tap the image for the full screen.</span>
+              <ol class="legend legend--phone">
+                <li><span><b>The chosen response</b> is confirmed.</span></li>
+                <li><span><b>The failure scenario</b> is already filled in.</span></li>
+                <li><span><b>A comment</b> records how the person will proceed.</span></li>
+              </ol>
+            </figcaption>
           </figure>
         </div>
         <div class="folds">
@@ -453,33 +504,33 @@
           <h2 class="h2" id="h-06" data-reveal>Dense data, <em>still easy to scan.</em></h2>
           <p class="lede" data-reveal>I also designed the tables, small components and landing page shared across SynOps, and contributed to UX audits of the built screens.</p>
         </div>
+        <figure class="shot mt-m" data-reveal>
+          <button class="shot__frame" type="button" data-zoom data-title="Reports table">
+            <img src="assets/screens/manage-reports.png" width="1440" height="900" loading="lazy" decoding="async" alt="Reports table with All and Favorites tabs, filter dropdowns, and columns for report name, created by, generated date, schedule frequency, next schedule date and status chips such as Generating, Completed and Failed, with download and more actions on each row and a toast confirming a report is being generated.">
+            <span class="mark" style="--x: 6.6%; --y: 25%" aria-hidden="true">1</span>
+            <span class="mark" style="--x: 11.5%; --y: 31.8%" aria-hidden="true">2</span>
+            <span class="mark" style="--x: 76.4%; --y: 38.8%" aria-hidden="true">3</span>
+            <span class="mark" style="--x: 91%; --y: 31.8%" aria-hidden="true">4</span>
+            <span class="mark" style="--x: 63%; --y: 12%" aria-hidden="true">5</span>
+            <span class="zoom-hint">View full size ↗</span>
+          </button>
+          <figcaption><span class="shot__label">Annotated table</span><span class="shot__title">Reports: one table pattern, reused across the platform</span></figcaption>
+        </figure>
+        <ol class="legend legend--2" data-reveal>
+          <li><span><b>Filters</b> sit above the table as compact dropdowns, so the data stays in view.</span></li>
+          <li><span><b>Header hierarchy:</b> sortable column headers, with the key column separated from the rest.</span></li>
+          <li><span><b>Status chips</b> use colour and a text label, never colour alone.</span></li>
+          <li><span><b>Row actions</b> live in a fixed column on the right with consistent icons.</span></li>
+          <li><span><b>Feedback:</b> a toast confirms background work, like a report being generated.</span></li>
+        </ol>
         <div class="folds">
           <p class="kick">Supporting detail</p>
           <details class="fold" id="components">
-            <summary class="fold__sum"><span class="fold__text"><span class="fold__t">Tables and components</span><span class="fold__d">One annotated table pattern, and form components in use</span></span><span class="fold__icon" aria-hidden="true"></span></summary>
+            <summary class="fold__sum"><span class="fold__text"><span class="fold__t">Tables and components</span><span class="fold__d">What I designed, and form components in use</span></span><span class="fold__icon" aria-hidden="true"></span></summary>
             <div class="fold__body">
               <h3 class="h3">Tables and components</h3>
               <p class="body">Enterprise tables carry most of the work in SynOps. I designed them around header hierarchy, grouping, status indicators, row actions, spacing and interaction states, plus the small reusable components around them: buttons, status chips, icons, dropdowns and form controls.</p>
               <figure class="shot mt-s">
-                <button class="shot__frame" type="button" data-zoom data-title="Reports table">
-                  <img src="assets/screens/manage-reports.png" width="1440" height="900" loading="lazy" decoding="async" alt="Reports table with All and Favorites tabs, filter dropdowns, and columns for report name, created by, generated date, schedule frequency, next schedule date and status chips such as Generating, Completed and Failed, with download and more actions on each row and a toast confirming a report is being generated.">
-                  <span class="mark" style="--x: 6.6%; --y: 25%" aria-hidden="true">1</span>
-                  <span class="mark" style="--x: 11.5%; --y: 31.8%" aria-hidden="true">2</span>
-                  <span class="mark" style="--x: 76.4%; --y: 38.8%" aria-hidden="true">3</span>
-                  <span class="mark" style="--x: 91%; --y: 31.8%" aria-hidden="true">4</span>
-                  <span class="mark" style="--x: 63%; --y: 12%" aria-hidden="true">5</span>
-                  <span class="zoom-hint">View full size ↗</span>
-                </button>
-                <figcaption><span class="shot__label">Annotated table</span><span class="shot__title">Reports: one table pattern, reused across the platform</span></figcaption>
-              </figure>
-              <ol class="legend legend--2">
-                <li><span><b>Filters</b> sit above the table as compact dropdowns, so the data stays in view.</span></li>
-                <li><span><b>Header hierarchy:</b> sortable column headers, with the key column separated from the rest.</span></li>
-                <li><span><b>Status chips</b> use colour and a text label, never colour alone.</span></li>
-                <li><span><b>Row actions</b> live in a fixed column on the right with consistent icons.</span></li>
-                <li><span><b>Feedback:</b> a toast confirms background work, like a report being generated.</span></li>
-              </ol>
-              <figure class="shot mt-m">
                 <button class="shot__frame" type="button" data-zoom data-title="Form components in use">
                   <img src="assets/screens/schedule-report.png" width="1440" height="900" loading="lazy" decoding="async" alt="Schedule Recurring Report side panel over a report builder: date pickers, weekday toggle chips, a repeat-every dropdown and number field, a summarised email report switch, and a searchable people picker with checkboxes, with Cancel and Save buttons.">
                   <span class="zoom-hint">View full size ↗</span>

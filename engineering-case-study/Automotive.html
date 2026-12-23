@@ -42,10 +42,13 @@
           <li><a class="nav-link" href="../index.html#experience">Experience</a></li>
         </ul>
       </nav>
-      <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-menu">
-        <span class="menu-button__label">Menu</span>
-        <span class="menu-button__icon" aria-hidden="true"><i></i><i></i></span>
-      </button>
+      <div class="site-header__actions">
+        <a class="nav-link nav-link--resume" href="../assets/resume/Vanshika_Manghani_CV.pdf" download="Vanshika_Manghani_CV.pdf">Resume <span class="nav-link__icon" aria-hidden="true">↓</span></a>
+        <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-menu">
+          <span class="menu-button__label">Menu</span>
+          <span class="menu-button__icon" aria-hidden="true"><i></i><i></i></span>
+        </button>
+      </div>
     </div>
   </header>
 
@@ -61,6 +64,7 @@
           <li><a href="../index.html#work" aria-current="page"><span class="menu-list__num">02</span><span class="menu-list__text">My work</span></a></li>
           <li><a href="../index.html#experience"><span class="menu-list__num">03</span><span class="menu-list__text">Experience</span></a></li>
           <li><a href="../index.html#contact"><span class="menu-list__num">04</span><span class="menu-list__text">Contact</span></a></li>
+          <li><a href="../assets/resume/Vanshika_Manghani_CV.pdf" download="Vanshika_Manghani_CV.pdf"><span class="menu-list__num">05</span><span class="menu-list__text">Resume</span></a></li>
         </ol>
       </nav>
       <div class="menu-overlay__foot">
@@ -89,10 +93,11 @@
             <span class="eyebrow">Nexus Automotive · AI Product Design · Enterprise UX</span>
             <h1 class="title" id="cs-title" tabindex="-1">Designing Human-Centred <em>AI Engineering</em> for Nexus Automotive</h1>
             <p class="cover__lead">Human-centred AI workflows for automotive system and software engineering.</p>
-            <!-- Summary: one <div> per row; add a Team or Timeline row the same way -->
+            <!-- Summary: one <div> per row; add a Team row the same way -->
             <dl class="brief">
               <div><dt>Problem</dt><dd>People need to see what an agent used, what it is doing and where it failed, and safety-critical artefacts need human review before approval.</dd></div>
               <div><dt>My role</dt><dd>User Experience Designer, led UX for the AI-driven engineering workflows</dd></div>
+              <div><dt>Timeline</dt><dd>3 months</dd></div>
               <div><dt>Outcome</dt><dd>MVP features built; they led the client to commit to the full-scope project</dd></div>
             </dl>
             <ul class="pills" aria-label="Disciplines">
@@ -196,18 +201,42 @@
           </dl>
         <div class="duo">
           <figure class="shot" data-reveal>
-            <button class="shot__frame" type="button" data-zoom data-title="Sources in view">
-              <img src="assets/screenshots/execution-fetch.jpg" width="2880" height="1800" loading="lazy" decoding="async" alt="Agent execution screen for a hazard and operability study, listing the knowledge sources being fetched, with progress and the steps still to come.">
+            <button class="shot__frame" type="button" data-zoom data-full="assets/screenshots/execution-fetch.jpg" data-title="Sources in view">
+              <picture>
+                <source media="(max-width: 639px)" srcset="assets/screenshots/phone/execution-fetch.webp" width="816" height="322" type="image/webp">
+                <img src="assets/screenshots/execution-fetch.jpg" width="2880" height="1800" loading="lazy" decoding="async" data-alt-phone="Close-up of an agent run: Agent, fetching from Knowledge Brain, with four sources ticked, from the controlled HARA method to operational situation and exposure guidance." alt="Agent execution screen for a hazard and operability study, listing the knowledge sources being fetched, with progress and the steps still to come.">
+              </picture>
+              <span class="mark mark--phone" style="--x: 76%; --y: 13%" aria-hidden="true">1</span>
+              <span class="mark mark--phone" style="--x: 76%; --y: 71%" aria-hidden="true">2</span>
               <span class="zoom-hint">View full size ↗</span>
             </button>
-            <figcaption><span class="shot__label">Execution</span><span class="shot__title">Sources fetched, shown as they load</span></figcaption>
+            <figcaption><span class="shot__label">Execution</span><span class="shot__title">Sources fetched, shown as they load</span>
+              <span class="shot__more">Close-up. Tap the image for the full screen.</span>
+              <ol class="legend legend--phone">
+                <li><span><b>Current step:</b> the agent says where it is fetching from.</span></li>
+                <li><span><b>Sources</b> are ticked off as they load.</span></li>
+              </ol>
+            </figcaption>
           </figure>
           <figure class="shot" data-reveal>
-            <button class="shot__frame" type="button" data-zoom data-title="Failed step, pinpointed">
-              <img src="assets/screenshots/run-huddle-error.jpg" width="2880" height="1800" loading="lazy" decoding="async" alt="Runs table with an Agent Huddle panel open: completed steps with confidence scores, one step marked as failed, and the remaining steps waiting.">
+            <button class="shot__frame" type="button" data-zoom data-full="assets/screenshots/run-huddle-error.jpg" data-title="Failed step, pinpointed">
+              <picture>
+                <source media="(max-width: 639px)" srcset="assets/screenshots/phone/run-huddle-error.webp" width="716" height="580" type="image/webp">
+                <img src="assets/screenshots/run-huddle-error.jpg" width="2880" height="1800" loading="lazy" decoding="async" data-alt-phone="Close-up of the Agent Huddle: Stakeholder Requirements complete with confidence 89 out of 100, Sensor Topology and Type marked Step failed, and two later steps waiting." alt="Runs table with an Agent Huddle panel open: completed steps with confidence scores, one step marked as failed, and the remaining steps waiting.">
+              </picture>
+              <span class="mark mark--phone" style="--x: 68%; --y: 11.5%" aria-hidden="true">1</span>
+              <span class="mark mark--phone" style="--x: 63%; --y: 42.5%" aria-hidden="true">2</span>
+              <span class="mark mark--phone" style="--x: 56%; --y: 63.5%" aria-hidden="true">3</span>
               <span class="zoom-hint">View full size ↗</span>
             </button>
-            <figcaption><span class="shot__label">Agent Huddle</span><span class="shot__title">Confidence per step, and the exact step that failed</span></figcaption>
+            <figcaption><span class="shot__label">Agent Huddle</span><span class="shot__title">Confidence per step, and the exact step that failed</span>
+              <span class="shot__more">Close-up. Tap the image for the full screen.</span>
+              <ol class="legend legend--phone">
+                <li><span><b>Confidence</b> is shown for a completed step.</span></li>
+                <li><span><b>The failed step</b> is named.</span></li>
+                <li><span><b>Later steps</b> are shown as waiting.</span></li>
+              </ol>
+            </figcaption>
           </figure>
         </div>
         </article>
@@ -221,11 +250,24 @@
           </dl>
         <div class="duo">
           <figure class="shot" data-reveal>
-            <button class="shot__frame" type="button" data-zoom data-title="Input validation checkpoint">
-              <img src="assets/screenshots/execution-inputs.jpg" width="2880" height="1800" loading="lazy" decoding="async" alt="Inputs and validation step: each input fetched from upstream work, such as system requirements, sensor topology and vehicle architecture, with download and upload actions, and a validation checklist below.">
+            <button class="shot__frame" type="button" data-zoom data-full="assets/screenshots/execution-inputs.jpg" data-title="Input validation checkpoint">
+              <picture>
+                <source media="(max-width: 639px)" srcset="assets/screenshots/phone/execution-inputs.webp" width="720" height="530" type="image/webp">
+                <img src="assets/screenshots/execution-inputs.jpg" width="2880" height="1800" loading="lazy" decoding="async" data-alt-phone="Close-up of the input list: four inputs marked fetched automatically, each with Download and Upload buttons." alt="Inputs and validation step: each input fetched from upstream work, such as system requirements, sensor topology and vehicle architecture, with download and upload actions, and a validation checklist below.">
+              </picture>
+              <span class="mark mark--phone" style="--x: 20%; --y: 25.3%" aria-hidden="true">1</span>
+              <span class="mark mark--phone" style="--x: 60%; --y: 25.3%" aria-hidden="true">2</span>
+              <span class="mark mark--phone" style="--x: 84%; --y: 25.3%" aria-hidden="true">3</span>
               <span class="zoom-hint">View full size ↗</span>
             </button>
-            <figcaption><span class="shot__label">Human checkpoint 1</span><span class="shot__title">Every input visible, replaceable and validated</span></figcaption>
+            <figcaption><span class="shot__label">Human checkpoint 1</span><span class="shot__title">Every input visible, replaceable and validated</span>
+              <span class="shot__more">Close-up. Tap the image for the full screen.</span>
+              <ol class="legend legend--phone">
+                <li><span><b>Each input</b> is marked as fetched automatically.</span></li>
+                <li><span><b>Download</b> to check what the agent took.</span></li>
+                <li><span><b>Upload</b> to replace it with a corrected version.</span></li>
+              </ol>
+            </figcaption>
           </figure>
           <figure class="shot" data-reveal>
             <button class="shot__frame" type="button" data-zoom data-title="Knowledge review pipeline">
@@ -262,11 +304,22 @@
           </dl>
         <div class="duo">
           <figure class="shot" data-reveal>
-            <button class="shot__frame" type="button" data-zoom data-title="Traceability and gaps">
-              <img src="assets/screenshots/review-traceability-crop.jpg" width="2880" height="1485" loading="lazy" decoding="async" alt="Traceability matrix: counts of requirements, findings, hazardous events and safety goals, coverage bars per link type, and an uncovered list noting that missing items are kept open, never invented.">
+            <button class="shot__frame" type="button" data-zoom data-full="assets/screenshots/review-traceability-crop.jpg" data-title="Traceability and gaps">
+              <picture>
+                <source media="(max-width: 639px)" srcset="assets/screenshots/phone/review-traceability.webp" width="836" height="276" type="image/webp">
+                <img src="assets/screenshots/review-traceability-crop.jpg" width="2880" height="1485" loading="lazy" decoding="async" data-alt-phone="Close-up of the Uncovered list: 2 HAZOP findings are pending questions; HE-007 is ASIL pending and not linkable to a safety goal yet; 2 safety goals have no FTTI, kept as open items, never invented." alt="Traceability matrix: counts of requirements, findings, hazardous events and safety goals, coverage bars per link type, and an uncovered list noting that missing items are kept open, never invented.">
+              </picture>
+              <span class="mark mark--phone" style="--x: 25%; --y: 12%" aria-hidden="true">1</span>
+              <span class="mark mark--phone" style="--x: 92%; --y: 58%" aria-hidden="true">2</span>
               <span class="zoom-hint">View full size ↗</span>
             </button>
-            <figcaption><span class="shot__label">Traceability</span><span class="shot__title">Coverage measured, gaps kept open</span></figcaption>
+            <figcaption><span class="shot__label">Traceability</span><span class="shot__title">Coverage measured, gaps kept open</span>
+              <span class="shot__more">Close-up. Tap the image for the full screen.</span>
+              <ol class="legend legend--phone">
+                <li><span><b>Uncovered items</b> are listed, not hidden.</span></li>
+                <li><span><b>HE-007</b> is shown as pending, not yet linkable to a safety goal.</span></li>
+              </ol>
+            </figcaption>
           </figure>
           <figure class="shot" data-reveal>
             <button class="shot__frame" type="button" data-zoom data-title="Audit history">

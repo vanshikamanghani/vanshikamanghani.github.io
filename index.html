@@ -45,10 +45,13 @@
           <li><a class="nav-link" href="#experience" data-nav="experience">Experience</a></li>
         </ul>
       </nav>
-      <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-menu">
-        <span class="menu-button__label">Menu</span>
-        <span class="menu-button__icon" aria-hidden="true"><i></i><i></i></span>
-      </button>
+      <div class="site-header__actions">
+        <a class="nav-link nav-link--resume" href="assets/resume/Vanshika_Manghani_CV.pdf" download="Vanshika_Manghani_CV.pdf">Resume <span class="nav-link__icon" aria-hidden="true">↓</span></a>
+        <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-menu">
+          <span class="menu-button__label">Menu</span>
+          <span class="menu-button__icon" aria-hidden="true"><i></i><i></i></span>
+        </button>
+      </div>
     </div>
   </header>
 
@@ -65,6 +68,7 @@
           <li><a href="#work" data-nav="work"><span class="menu-list__num">02</span><span class="menu-list__text">My work</span></a></li>
           <li><a href="#experience" data-nav="experience"><span class="menu-list__num">03</span><span class="menu-list__text">Experience</span></a></li>
           <li><a href="#contact" data-nav="contact"><span class="menu-list__num">04</span><span class="menu-list__text">Contact</span></a></li>
+          <li><a href="assets/resume/Vanshika_Manghani_CV.pdf" download="Vanshika_Manghani_CV.pdf"><span class="menu-list__num">05</span><span class="menu-list__text">Resume</span></a></li>
         </ol>
       </nav>
       <div class="menu-overlay__foot">
@@ -104,7 +108,7 @@
             </h1>
 
             <div class="hero__meta">
-              <p class="hero__intro">I design AI and enterprise tools where people can check, correct and approve what the AI does.</p>
+              <p class="hero__intro">I’m Vanshika — a Product Designer working across AI-enabled products, enterprise experiences and research-led solutions. I turn layered problems into experiences people can understand and use.</p>
               <div class="hero__actions">
                 <a class="button button--light" href="#work">My work <span class="button__arrow" aria-hidden="true">↘</span></a>
                 <a class="link-arrow link-arrow--light" href="#about">About me <span class="link-arrow__icon" aria-hidden="true">→</span></a>
@@ -119,6 +123,20 @@
               <span class="hero__status-sep" aria-hidden="true">·</span>
               <span class="hero__clock" data-clock aria-hidden="true">IST</span>
             </p>
+          </div>
+
+          <!-- Desktop only: below 1280px the tiny inline GIF is used, so the screenshot is never downloaded -->
+          <div class="hero__shot">
+            <p class="hero__note hand-note">Approve, or request changes
+              <svg viewBox="0 0 90 44" aria-hidden="true" focusable="false"><path d="M4 8 C 22 34, 50 38, 82 26 M70 17 L83 26 L71 37"/></svg>
+            </p>
+            <a class="hero__shot-link" href="engineering-case-study/Automotive.html" data-cursor="View">
+              <span class="hero__shot-bar">Nexus Automotive case study <span aria-hidden="true">→</span></span>
+              <picture>
+                <source media="(min-width: 1280px)" srcset="assets/images/hero/automotive-document-review.webp" type="image/webp">
+                <img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" width="1047" height="802" decoding="async" alt="Review screen for a source document marked In Review, with Approve document and Request changes buttons.">
+              </picture>
+            </a>
           </div>
 
         </div>
@@ -524,7 +542,7 @@
             <h1 class="display-s" id="soulo-title" tabindex="-1">Soulo<span class="accent">.</span></h1>
             <p class="lead lead--lt">What if your phone had a spirit that grew when you went outside?</p>
             <div class="rule rule--lt"></div>
-            <!-- Summary: one <div> per row; add a Team or Timeline row the same way -->
+            <!-- Summary: one <div> per row; add a Team row the same way -->
             <dl class="brief">
               <div><dt>Problem</dt><dd>Digital wellbeing tools map how much people use their phones, but not what to do instead.</dd></div>
               <div><dt>My role</dt><dd>UX Researcher &amp; Product Designer</dd></div>
