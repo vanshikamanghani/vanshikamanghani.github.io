@@ -27,18 +27,14 @@ Routes:
 - `assets/js/main.js` — India local time in the hero, footer year, desktop cursor follower
 - `assets/fonts/` — Archivo Black, Space Grotesk, DM Sans, Caveat (woff2); `fonts/soulo/` holds Lora + Poppins extracted from the original case study
 - `assets/images/soulo/` — 18 extracted case-study visuals
-- `assets/images/profile/` — place your portrait here
+- `assets/images/profile/` — portrait cut-out used in the About section
 - `assets/resume/Vanshika_Manghani_CV.pdf` — downloadable CV
 
-The hero portrait is `assets/images/profile/vanshika.jpg` (800px, square; full-size original alongside). Each project card links to its own case-study folder: `engineering-case-study/`, `synops-case-study/` and `brand-case-study/` (Soulo is an in-page view).
+Each project card links to its own case-study folder: `engineering-case-study/`, `synops-case-study/` and `brand-case-study/` (Soulo is an in-page view).
 
-## Adding your portrait
+## Portrait
 
-Save the photo as `assets/images/profile/vanshika.jpg` (portrait orientation, about 4:5), then in `index.html` replace the `<div class="portrait__frame" …>…</div>` block with:
-
-```html
-<img class="portrait__img" src="assets/images/profile/vanshika.jpg" alt="Portrait of Vanshika Manghani">
-```
+The portrait sits in the About section as a cut-out with a transparent background: `assets/images/profile/vanshika-cutout.webp` (900px square). It is placed straight on the page (no frame), with the spinning badge and the "that's me!" note around it; styles are under `.about__portrait` in `main.css`. To replace it, export a new square image with a transparent background under the same name.
 
 ## Layout rules (to keep text from clipping)
 
