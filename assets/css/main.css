@@ -458,7 +458,9 @@ main:focus { outline: none; }
 .about__me-arrow path { fill: none; stroke: var(--pink); stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
 @media (max-width: 639px) { .about__me { left: 0; } }
 @media (min-width: 900px) {
-  .about__grid { grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: clamp(40px, 6vw, 96px); align-items: end; }
+  .about__grid { grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: clamp(40px, 6vw, 96px); align-items: start; }
+  /* Smaller heading so portrait + heading sit level with the copy column */
+  .about__title { font-size: clamp(2.6rem, 8.4cqi, 6rem); }
 }
 
 /* =========================================================================
