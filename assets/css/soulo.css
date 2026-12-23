@@ -196,6 +196,14 @@
 .soulo-view .bar--t2 .bar__fill { background: var(--sage); }
 .soulo-view .bar--t3 .bar__fill { background: #a0c0a0; }
 .soulo-view .bar--t4 .bar__fill { background: #c0d8c0; }
+/* Concept validation: only the chosen idea is emphasised; the "Chosen" tag
+   carries the meaning so it does not rely on colour alone */
+.soulo-view .bar--lead .bar__lbl { font-weight: 600; color: var(--leaf); }
+.soulo-view .bar--muted .bar__lbl, .soulo-view .bar--muted .bar__val { color: var(--ink3); }
+.soulo-view .bar--muted .bar__fill { background: var(--mist); }
+.soulo-view .bar__tag { display: inline-block; margin-left: 6px; padding: 1px 7px; border: 1px solid currentColor; border-radius: 999px; font-size: 10.5px; font-weight: 700; letter-spacing: .08em; line-height: 1.5; text-transform: uppercase; vertical-align: 1px; white-space: nowrap; }
+.soulo-view .bars__note { margin-bottom: 14px; font-size: 12px; line-height: 1.5; color: var(--ink3); }
+.soulo-view .bars__why { margin-top: 20px; }
 .motion-ready .soulo-view .bars:not(.is-in) .bar__fill { transform: scaleX(0); }
 .motion-ready .soulo-view .bar__fill { transition: transform 1.2s var(--ease-out); }
 @media (max-width: 380px) {
