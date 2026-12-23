@@ -19,7 +19,7 @@
   const views = new Map([...document.querySelectorAll("[data-view]")].map((el) => [el.dataset.view, el]));
   const ROUTES = { top: "home", work: "home", about: "home", contact: "home", experience: "experience", soulo: "soulo" };
   const VIEW_TOP = new Set(["top", "experience", "soulo"]);
-  const HOME_SECTIONS = ["top", "about", "work", "contact"];
+  const HOME_SECTIONS = ["top", "work", "about", "contact"];
 
   const curtain = document.querySelector(".view-curtain");
   const menu = document.getElementById("site-menu");

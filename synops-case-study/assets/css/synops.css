@@ -25,14 +25,14 @@
 .browser { margin: clamp(40px, 6vw, 72px) 0 0; border-radius: var(--shot-radius); overflow: hidden; background: #fff; box-shadow: 0 30px 80px rgba(0,0,0,.45), 0 0 0 1px rgba(255,255,255,.08); }
 .browser__bar { display: flex; align-items: center; gap: 6px; padding: 10px 14px; background: #ece9f5; }
 .browser__bar i { width: 10px; height: 10px; border-radius: 50%; background: #cfc8e4; }
-.browser__bar span { margin-left: 10px; padding: 3px 12px; border-radius: 999px; background: #fff; font: 500 11px var(--font-ui); color: #6b6585; }
+.browser__bar span { margin-left: 10px; padding: 3px 12px; border-radius: 999px; background: #fff; font: 500 12px var(--font-ui); color: #6b6585; }
 .browser img { width: 100%; height: auto; }
 .browser figcaption { padding: 12px 16px; background: var(--night-2); color: var(--body-lt); font-size: 12.5px; line-height: 1.5; }
 
-/* ---------- Video (crops the recording's top strip; controls stay visible) ---------- */
+/* ---------- Video ---------- */
 .vid { margin: 0; min-width: 0; }
 .vid__frame { position: relative; overflow: hidden; border-radius: var(--shot-radius); background: #000; aspect-ratio: var(--ar, 16 / 10); box-shadow: 0 24px 60px rgba(18, 20, 42, .16), 0 0 0 1px rgba(18, 20, 42, .07); }
-.vid__frame video { display: block; width: 100%; height: auto; margin-top: var(--crop-top, 0); }
+.vid__frame video { display: block; width: 100%; height: auto; }
 .vid figcaption { display: grid; gap: 4px; margin-top: 16px; }
 
 /* ---------- Role list ---------- */
@@ -44,7 +44,7 @@
 
 /* ---------- Personas: highlight the primary ones ---------- */
 .persona--primary { border-color: rgba(91, 47, 208, .45); box-shadow: inset 0 0 0 1px rgba(91, 47, 208, .18); }
-.persona__flag { margin-left: auto; padding: 3px 9px; border-radius: 999px; background: var(--mist); color: var(--sky-deep); font: 600 10px var(--font-ui); letter-spacing: .1em; text-transform: uppercase; white-space: nowrap; }
+.persona__flag { margin-left: auto; padding: 3px 8px; border-radius: 999px; background: var(--mist); color: var(--sky-deep); font: 600 12px var(--font-ui); letter-spacing: .03em; text-transform: uppercase; white-space: nowrap; }
 .footnote { margin-top: 18px; font-size: 13px; line-height: 1.6; color: var(--ink3); }
 .s--night .footnote { color: #9a92ba; }
 
@@ -76,7 +76,7 @@
 .journey { margin-top: 28px; }
 .journey + .journey { margin-top: 32px; }
 .journey__who { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 12px; margin-bottom: 12px; font: 600 15px var(--font-ui); }
-.journey__who span { font: 600 10.5px var(--font-ui); letter-spacing: .14em; text-transform: uppercase; color: var(--sky-deep); }
+.journey__who span { font: 600 12px var(--font-ui); letter-spacing: .14em; text-transform: uppercase; color: var(--sky-deep); }
 .journey__track { display: flex; gap: 12px; overflow-x: auto; padding-bottom: 8px; scroll-snap-type: x proximity; scrollbar-width: thin; counter-reset: js; }
 .journey__step { position: relative; flex: 1 0 170px; scroll-snap-align: start; padding: 16px 16px 18px; border: 1px solid var(--rule); border-radius: 14px; background: #fff; }
 .journey__step::before { counter-increment: js; content: counter(js); display: grid; place-items: center; width: 26px; height: 26px; margin-bottom: 10px; border-radius: 50%; background: var(--mist); color: var(--sky-deep); font: 700 12px var(--font-ui); }
@@ -97,7 +97,7 @@
 /* ---------- Landing-page questions ---------- */
 .questions { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-top: 28px; }
 .questions li { padding: 18px 20px; border-radius: 14px; background: var(--mist); font: 600 clamp(1rem, 1.6vw, 1.2rem)/1.3 var(--font-ui); color: var(--ink); }
-.questions li span { display: block; margin-bottom: 6px; font: 600 11px var(--font-ui); letter-spacing: .14em; color: var(--sky-deep); }
+.questions li span { display: block; margin-bottom: 6px; font: 600 12px var(--font-ui); letter-spacing: .14em; color: var(--sky-deep); }
 @media (min-width: 900px) { .questions { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
 
 /* ---------- Outcomes ---------- */
@@ -105,7 +105,7 @@
 .outlist li { position: relative; padding-left: 20px; font-size: 15px; line-height: 1.6; color: var(--ink2); }
 .outlist li::before { content: ""; position: absolute; left: 0; top: .62em; width: 8px; height: 8px; border-radius: 2px; background: var(--sky-deep); }
 .intent { margin-top: 28px; padding: 22px 24px; border: 1px dashed rgba(91, 47, 208, .45); border-radius: 16px; background: #fff; }
-.intent__k { display: inline-block; margin-bottom: 8px; padding: 3px 10px; border-radius: 999px; background: var(--mist); color: var(--sky-deep); font: 600 10.5px var(--font-ui); letter-spacing: .12em; text-transform: uppercase; }
+.intent__k { display: inline-block; margin-bottom: 8px; padding: 3px 10px; border-radius: 999px; background: var(--mist); color: var(--sky-deep); font: 600 12px var(--font-ui); letter-spacing: .12em; text-transform: uppercase; }
 .milestone { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 18px; padding: 20px 24px; border-radius: 16px; background: var(--night); color: #fff; }
 .milestone b { font: 600 clamp(1.2rem, 2.2vw, 1.6rem)/1.2 var(--font-ui); letter-spacing: -.02em; }
-.milestone span { padding: 4px 12px; border-radius: 999px; background: var(--sky); color: var(--night); font: 600 11px var(--font-ui); letter-spacing: .12em; text-transform: uppercase; }
+.milestone span { padding: 4px 12px; border-radius: 999px; background: var(--sky); color: var(--night); font: 600 12px var(--font-ui); letter-spacing: .12em; text-transform: uppercase; }
