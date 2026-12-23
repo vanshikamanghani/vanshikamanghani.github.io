@@ -81,7 +81,7 @@
 .soulo-view .display-s:focus { outline: none; }
 .soulo-view .cover .lead { max-width: 520px; margin-bottom: 28px; }
 .soulo-view .cover .rule { margin-block: 0 clamp(32px, 3vw, 44px); } /* same space as above the other case-study summaries */
-.soulo-view .brief { --brief-line: var(--forest-line); --brief-key: var(--sage); margin-bottom: var(--brief-space-after); }
+.soulo-view .brief { --brief-line: var(--forest-line); --brief-key: var(--sage); margin-block: 0 var(--brief-space-after); }
 .soulo-view .brief dd { color: var(--cream); }
 .soulo-view .pills { display: flex; flex-wrap: wrap; gap: 8px; }
 .soulo-view .pill { display: inline-flex; align-items: center; padding: 6px 16px; border-radius: 100px; font-size: 12px; font-weight: 500; }

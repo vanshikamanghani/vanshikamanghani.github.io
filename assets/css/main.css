@@ -199,6 +199,7 @@ main:focus { outline: none; }
 /* Case-study summary (Problem · My role · Timeline · Outcome). One spacing
    scale for all case studies: space around the block, row padding, column gap. */
 .brief { --brief-space-before: clamp(32px, 3vw, 44px); --brief-space-after: clamp(28px, 2.6vw, 36px);
+  margin-block: var(--brief-space-before) var(--brief-space-after);
   border-top: 1px solid var(--brief-line, currentColor); }
 .brief > div { display: grid; grid-template-columns: 6.5rem minmax(0, 1fr); gap: 24px; padding-block: 16px; border-bottom: 1px solid var(--brief-line, currentColor); }
 @media (max-width: 639px) { .brief > div { grid-template-columns: 5.75rem minmax(0, 1fr); gap: 16px; padding-block: 12px; } }

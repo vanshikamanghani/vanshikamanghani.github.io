@@ -58,7 +58,7 @@
 .b-hero { padding-block: clamp(40px, 6vw, 88px) clamp(48px, 6vw, 80px); }
 .b-hero__grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: clamp(28px, 5vw, 80px); align-items: center; }
 .b-hero__title { font: 500 clamp(2.8rem, 7vw, 6.6rem)/1 var(--serif); letter-spacing: -.045em; margin-top: 22px; text-wrap: balance; }
-.bcs .brief { --brief-line: var(--b-line); --brief-key: var(--b-blue); margin-top: var(--brief-space-before); }
+.bcs .brief { --brief-line: var(--b-line); --brief-key: var(--b-blue); margin-block: var(--brief-space-before) 0; }
 .bcs .brief dt { font-family: var(--font-ui); }
 .b-hero__visual { position: relative; min-width: 0; }
 .b-hero__photo { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: center 30%; background: var(--b-rose-soft); }
