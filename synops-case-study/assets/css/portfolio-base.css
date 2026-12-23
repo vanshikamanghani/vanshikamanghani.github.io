@@ -194,6 +194,12 @@ main:focus { outline: none; }
 }
 .chips--sm > li { padding: 5px 12px; font-size: 13px; }
 
+/* Case-study summary: one row per fact. Each page sets the two colours. */
+.brief { border-top: 1px solid var(--brief-line, currentColor); }
+.brief > div { display: grid; grid-template-columns: 5.75rem minmax(0, 1fr); gap: 16px; padding-block: 10px; border-bottom: 1px solid var(--brief-line, currentColor); }
+.brief dt { font-size: 12px; font-weight: 600; line-height: 1.85; letter-spacing: .1em; text-transform: uppercase; color: var(--brief-key, currentColor); }
+.brief dd { font-size: 15px; line-height: 1.5; text-wrap: pretty; }
+
 /* Next case study: title plus a one-line hook. Type family comes from the page. */
 .next-link { display: inline-flex; align-items: center; justify-content: space-between; gap: 24px; max-width: 30em; }
 @media (max-width: 639px) { .next-link { width: 100%; } }

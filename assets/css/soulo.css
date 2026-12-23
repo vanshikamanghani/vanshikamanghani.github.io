@@ -79,11 +79,10 @@
   letter-spacing: -.03em; color: var(--cream);
 }
 .soulo-view .display-s:focus { outline: none; }
-.soulo-view .cover .lead { max-width: 520px; margin-bottom: 40px; }
-.soulo-view .cover .rule { margin-block: 0 40px; }
-.soulo-view .meta { display: flex; flex-wrap: wrap; gap: 24px 44px; margin-bottom: 44px; }
-.soulo-view .meta__k { font-size: 12px; font-weight: 500; letter-spacing: 2.5px; text-transform: uppercase; color: var(--sage); margin-bottom: 5px; }
-.soulo-view .meta__v { font-size: 14px; font-weight: 500; color: var(--cream); }
+.soulo-view .cover .lead { max-width: 520px; margin-bottom: 28px; }
+.soulo-view .cover .rule { margin-block: 0 28px; }
+.soulo-view .brief { --brief-line: var(--forest-line); --brief-key: var(--sage); margin-bottom: 28px; }
+.soulo-view .brief dd { color: var(--cream); }
 .soulo-view .pills { display: flex; flex-wrap: wrap; gap: 6px; }
 .soulo-view .pill { display: inline-flex; align-items: center; padding: 6px 16px; border-radius: 100px; font-size: 12px; font-weight: 500; }
 .soulo-view .pill--dk { background: #243322; color: var(--mist); }
@@ -197,10 +196,6 @@
 .soulo-view .bar--t2 .bar__fill { background: var(--sage); }
 .soulo-view .bar--t3 .bar__fill { background: #a0c0a0; }
 .soulo-view .bar--t4 .bar__fill { background: #c0d8c0; }
-.soulo-view .bar--lead .bar__lbl { font-weight: 600; color: var(--leaf); }
-.soulo-view .bar--muted .bar__lbl, .soulo-view .bar--muted .bar__val { color: var(--ink3); }
-.soulo-view .bar--m1 .bar__fill { background: #b0ceb0; }
-.soulo-view .bar--m2 .bar__fill { background: #c8dcc8; }
 .motion-ready .soulo-view .bars:not(.is-in) .bar__fill { transform: scaleX(0); }
 .motion-ready .soulo-view .bar__fill { transition: transform 1.2s var(--ease-out); }
 @media (max-width: 380px) {

@@ -2,7 +2,8 @@
    case-study.js — shared case-study behaviour (copied from the
    engineering case study): menu overlay, scroll progress, reveals,
    chapter counter and the screenshot lightbox.
-   SynOps addition: Tab is trapped inside the open lightbox.
+   SynOps additions: Tab is trapped inside the open lightbox, and links
+   or hashes that point into a closed <details> open it.
    Content is fully visible without JavaScript.
    ========================================================================= */
 (() => {
@@ -48,8 +49,13 @@
   /* ---------- Chapter counter in the sticky bar ---------- */
   const chapterOut = document.querySelector("[data-chapter-out]");
   if (chapterOut && canObserve) {
+    const inView = new Set();
     const chapterIO = new IntersectionObserver((entries) => {
-      entries.forEach((entry) => { if (entry.isIntersecting) chapterOut.textContent = entry.target.dataset.chapter; });
+      // Opening a fold can push the next chapter away without this one re-entering, so track what is in view.
+      entries.forEach((entry) => { entry.isIntersecting ? inView.add(entry.target) : inView.delete(entry.target); });
+      const entered = entries.filter((entry) => entry.isIntersecting).pop();
+      const current = entered ? entered.target : [...inView].pop();
+      if (current) chapterOut.textContent = current.dataset.chapter;
     }, { rootMargin: "-35% 0px -60% 0px" });
     document.querySelectorAll("[data-chapter]").forEach((s) => chapterIO.observe(s));
   }
@@ -60,10 +66,29 @@
       const target = document.querySelector(link.getAttribute("href"));
       if (!target) return;
       event.preventDefault();
+      openFolds(target);
       target.scrollIntoView({ behavior: reduceMotion ? "auto" : "smooth", block: "start" });
       history.replaceState(null, "", link.getAttribute("href"));
     });
   });
+
+  /* ---------- Supporting detail (<details>) ---------- */
+  function openFolds(el) {
+    for (let d = el.closest("details"); d; d = d.parentElement.closest("details")) d.open = true;
+  }
+  function openFromHash() {
+    let target = null;
+    try { target = document.getElementById(decodeURIComponent(location.hash.slice(1))); } catch (_) { /* malformed hash */ }
+    if (!target || !target.closest("details")) return;
+    openFolds(target);
+    target.scrollIntoView({ behavior: "auto", block: "start" });
+  }
+  window.addEventListener("hashchange", openFromHash);
+  window.addEventListener("load", openFromHash, { once: true }); // after images have settled
+  document.querySelectorAll("details").forEach((d) => d.addEventListener("toggle", () => {
+    if (!d.open) d.querySelectorAll("video").forEach((v) => v.pause());
+    updateProgress();
+  }));
 
   /* ---------- Menu overlay (same markup as the portfolio) ---------- */
   const menu = document.getElementById("site-menu");

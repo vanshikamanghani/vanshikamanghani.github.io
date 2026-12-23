@@ -71,13 +71,13 @@
     </div>
   </div>
 
-  <main id="main" tabindex="-1" class="eng syn">
+  <main id="main" tabindex="-1" class="eng eng--tight syn">
 
     <div class="cs-bar">
       <div class="container cs-bar__inner">
         <a class="cs-bar__back" href="../index.html#work"><span aria-hidden="true">←</span> Back to My work</a>
         <span class="cs-bar__title">SynOps 2.0<span class="cs-bar__sub">UX Case Study</span></span>
-        <span class="cs-bar__count"><span data-chapter-out>00</span> / 12</span>
+        <span class="cs-bar__count"><span data-chapter-out>00</span> / 07</span>
       </div>
     </div>
 
@@ -90,60 +90,46 @@
             <span class="eyebrow">Enterprise UX · Finance &amp; Accounting · AI-enabled operations</span>
             <h1 class="title" id="cs-title" tabindex="-1">SynOps 2.0: Designing for <em>Intelligent Enterprise Operations</em></h1>
             <p class="cover__lead">Persona-driven workflows for Cash Application, workflow monitoring, and scalable components in an AI-enabled operations platform.</p>
-            <dl class="meta">
-              <div><dt class="meta__k">Role</dt><dd class="meta__v">User Experience Designer</dd></div>
-              <div><dt class="meta__k">Domain</dt><dd class="meta__v">Enterprise Operations, Finance &amp; Accounting</dd></div>
-              <div><dt class="meta__k">Focus</dt><dd class="meta__v">Enterprise UX, workflow design, component design</dd></div>
-              <div><dt class="meta__k">Tools</dt><dd class="meta__v">Figma</dd></div>
+            <!-- Summary: one <div> per row; add a Team or Timeline row the same way -->
+            <dl class="brief">
+              <div><dt>Problem</dt><dd>Operations ran on disconnected systems and manual checks, and every role saw the same dense screens.</dd></div>
+              <div><dt>My role</dt><dd>User Experience Designer, part of the design team</dd></div>
+              <div><dt>Outcome</dt><dd>Live and in use</dd></div>
             </dl>
-            <ul class="pills" aria-label="Disciplines">
-              <li class="pill pill--dk">Cash Application</li><li class="pill pill--dk">Human-in-the-loop AI</li><li class="pill pill--dk">Workflow design</li><li class="pill pill--dk">Data tables</li><li class="pill pill--dk">Design systems</li>
+            <ul class="pills" aria-label="Disciplines and tools">
+              <li class="pill pill--dk">Cash Application</li><li class="pill pill--dk">Human-in-the-loop AI</li><li class="pill pill--dk">Workflow design</li><li class="pill pill--dk">Data tables</li><li class="pill pill--dk">Design systems</li><li class="pill pill--dk">Figma</li>
             </ul>
           </div>
           <nav class="chapters" aria-label="Case study chapters">
             <span class="chapters__label">Chapters</span>
             <ol class="chapters__list">
-              <li><a href="#overview" data-jump><span>01</span> Overview</a></li>
-              <li><a href="#problem" data-jump><span>02</span> The problem</a></li>
-              <li><a href="#role" data-jump><span>03</span> My role &amp; scope</a></li>
-              <li><a href="#personas" data-jump><span>04</span> Users &amp; personas</a></li>
-              <li><a href="#discovery" data-jump><span>05</span> Discovery</a></li>
-              <li><a href="#cash-app" data-jump><span>06</span> OTC Cash Application</a></li>
-              <li><a href="#process" data-jump><span>07</span> Design process</a></li>
-              <li><a href="#monitoring" data-jump><span>08</span> Workflow monitoring</a></li>
-              <li><a href="#components" data-jump><span>09</span> Tables &amp; components</a></li>
-              <li><a href="#landing" data-jump><span>10</span> Landing page</a></li>
-              <li><a href="#quality" data-jump><span>11</span> Validation &amp; quality</a></li>
-              <li><a href="#outcomes" data-jump><span>12</span> Outcomes &amp; learnings</a></li>
+              <li><a href="#problem" data-jump><span>01</span> The problem</a></li>
+              <li><a href="#role" data-jump><span>02</span> My role</a></li>
+              <li><a href="#cash-app" data-jump><span>03</span> Matching</a></li>
+              <li><a href="#exceptions" data-jump><span>04</span> Exceptions</a></li>
+              <li><a href="#monitoring" data-jump><span>05</span> Workflow monitoring</a></li>
+              <li><a href="#shared" data-jump><span>06</span> Shared UI &amp; quality</a></li>
+              <li><a href="#outcomes" data-jump><span>07</span> Outcome &amp; learnings</a></li>
             </ol>
           </nav>
         </div>
       </div>
     </section>
 
-    <!-- ===================== 01 OVERVIEW ===================== -->
-    <section class="s s--white" id="overview" data-chapter="01" aria-labelledby="h-01">
+    <!-- ===================== 01 THE PROBLEM ===================== -->
+    <section class="s s--white" id="problem" data-chapter="01" aria-labelledby="h-01">
       <div class="container">
-        <div class="s-head"><span class="s-head__label">Overview</span><span class="s-head__num">01 / 12</span></div>
+        <div class="s-head"><span class="s-head__label">The problem</span><span class="s-head__num">01 / 07</span></div>
         <div class="g2">
-          <div data-reveal><h2 class="h2" id="h-01">AI does the routine work. <em>People supervise, validate and resolve.</em></h2></div>
-          <div data-reveal>
-            <p class="lede">SynOps 2.0 is an AI-enabled enterprise operations platform that helps organisations manage, automate, monitor and optimise complex business processes.</p>
-            <p class="body">Traditional tools mainly track work. SynOps lets AI agents execute parts of a process while people supervise, validate and resolve exceptions. It supports Finance &amp; Accounting workflows such as Order to Cash, Invoice to Pay and Record to Report.</p>
+          <h2 class="h2" id="h-01" data-reveal>Operations ran on <em>disconnected systems and manual checks.</em></h2>
+          <div id="overview" data-reveal>
+            <p class="lede">Work was allocated by hand, dashboards lagged behind reality, and people double-checked records across tools.</p>
+            <p class="body">SynOps 2.0 is an AI-enabled platform for Finance &amp; Accounting workflows such as Order to Cash, Invoice to Pay and Record to Report. AI agents execute parts of a process while people supervise, validate and resolve exceptions.</p>
           </div>
         </div>
-      </div>
-    </section>
-
-    <!-- ===================== 02 THE PROBLEM ===================== -->
-    <section class="s s--paper" id="problem" data-chapter="02" aria-labelledby="h-02">
-      <div class="container">
-        <div class="s-head"><span class="s-head__label">The problem</span><span class="s-head__num">02 / 12</span></div>
-        <h2 class="h2" id="h-02" data-reveal>Operations ran on <em>disconnected systems and manual checks.</em></h2>
-        <p class="lede" data-reveal>Work was allocated by hand, dashboards lagged behind reality, and people double-checked records across tools.</p>
         <div class="g3 mt-m">
-          <article class="card" data-reveal><span class="card__n">01</span><h3 class="h4">Fragmented workflows</h3><p class="body">Users switched between systems to finish one task and lost context on the way.</p></article>
-          <article class="card" data-reveal><span class="card__n">02</span><h3 class="h4">High cognitive load</h3><p class="body">Dense records, statuses, SLAs, exceptions and approvals competed for attention without a clear hierarchy.</p></article>
+          <article class="card" data-reveal><span class="card__n">01</span><h3 class="h4">Fragmented workflows</h3><p class="body">Users switched between systems to finish one task and lost context.</p></article>
+          <article class="card" data-reveal><span class="card__n">02</span><h3 class="h4">High cognitive load</h3><p class="body">Statuses, SLAs, exceptions and approvals competed without a clear hierarchy.</p></article>
           <article class="card" data-reveal><span class="card__n">03</span><h3 class="h4">One-size-fits-all views</h3><p class="body">Analysts, team leads and leadership need different information, but saw the same screens.</p></article>
         </div>
         <!-- Old UI: the previous version of the platform, before SynOps 2.0 -->
@@ -170,283 +156,273 @@
             <figcaption><span class="shot__label">Old UI · Customer account</span><span class="shot__title">Dense data without a clear hierarchy</span></figcaption>
           </figure>
         </div>
-        <div class="statement" data-reveal>
-          <span class="statement__k">Problem statement</span>
-          <p>How might we simplify complex enterprise operations into an intuitive, role-based experience that helps users <em>focus on meaningful actions while AI handles repetitive processes?</em></p>
-        </div>
       </div>
     </section>
 
-    <!-- ===================== 03 MY ROLE & SCOPE ===================== -->
-    <section class="s s--white" id="role" data-chapter="03" aria-labelledby="h-03">
+    <!-- ===================== 02 MY ROLE ===================== -->
+    <section class="s s--paper" id="role" data-chapter="02" aria-labelledby="h-02">
       <div class="container">
-        <div class="s-head"><span class="s-head__label">My role &amp; scope</span><span class="s-head__num">03 / 12</span></div>
+        <div class="s-head"><span class="s-head__label">My role</span><span class="s-head__num">02 / 07</span></div>
         <div class="g2">
-          <h2 class="h2" id="h-03" data-reveal>Interaction design across <em>three parts of the platform.</em></h2>
-          <div data-reveal>
-            <p class="lede">As a User Experience Designer, I turned business requirements into flows, high-fidelity screens and reusable UI for a global enterprise client’s operations platform.</p>
-            <p class="body">I worked alongside other designers, business analysts and developers.</p>
-          </div>
+          <h2 class="h2" id="h-02" data-reveal>Interaction design across <em>three parts of the platform.</em></h2>
+          <p class="lede" data-reveal>I turned business requirements into flows, high-fidelity screens and reusable UI for a global enterprise client, working alongside other designers, business analysts and developers.</p>
         </div>
         <ol class="worked" data-reveal>
           <li><b>OTC Cash Application</b>Bank statement and payment-matching experiences, as part of the design team.</li>
           <li><b>Enterprise workflow monitoring</b>Workflow overview and case-level drill-down experiences.</li>
           <li><b>Shared UI</b>Enterprise data tables, small reusable components, and the SynOps landing page.</li>
         </ol>
-      </div>
-    </section>
-
-    <!-- ===================== 04 USERS & PERSONAS ===================== -->
-    <section class="s s--paper" id="personas" data-chapter="04" aria-labelledby="h-04">
-      <div class="container">
-        <div class="s-head"><span class="s-head__label">Users &amp; personas</span><span class="s-head__num">04 / 12</span></div>
-        <h2 class="h2" id="h-04" data-reveal>Four roles. <em>Two at the centre of Cash Application.</em></h2>
-        <div class="g4 mt-m">
-          <article class="card persona persona--primary" data-reveal>
-            <div class="persona__top"><span class="persona__badge" aria-hidden="true">CA</span><h3 class="persona__name">Cash Application Analyst</h3><span class="persona__flag">Primary</span></div>
-            <dl>
-              <div><dt>Responsibility</dt><dd>Applies incoming payments to the right open invoices.</dd></div>
-              <div><dt>Key goal</dt><dd>Post accurate matches quickly and clear the queue.</dd></div>
-              <div><dt>Pain point</dt><dd>Comparing statements, remittances and open AR across screens.</dd></div>
-              <div><dt>Design response</dt><dd>One statement view with matching evidence side by side and clear next actions.</dd></div>
-            </dl>
-          </article>
-          <article class="card persona persona--primary" data-reveal>
-            <div class="persona__top"><span class="persona__badge" aria-hidden="true">TL</span><h3 class="persona__name">Team Lead</h3><span class="persona__flag">Primary</span></div>
-            <dl>
-              <div><dt>Responsibility</dt><dd>Oversees the team’s queue, workload and exceptions.</dd></div>
-              <div><dt>Key goal</dt><dd>Keep work moving and catch problems early.</dd></div>
-              <div><dt>Pain point</dt><dd>No single view of queue health or where work is stuck.</dd></div>
-              <div><dt>Design response</dt><dd>Queue-level status and indicators, with drill-down into individual cases.</dd></div>
-            </dl>
-          </article>
-          <article class="card persona persona--lite" data-reveal>
-            <div class="persona__top"><span class="persona__badge" aria-hidden="true">CO</span><h3 class="persona__name">Collector</h3></div>
-            <dl>
-              <div><dt>Responsibility</dt><dd>Follows up with customers on outstanding payments.</dd></div>
-              <div><dt>Key goal</dt><dd>Know which accounts to contact next, and why.</dd></div>
-              <div><dt>Pain point</dt><dd>Account history and communication spread across tools.</dd></div>
-              <div><dt>Design response</dt><dd>A task list and account view that bring context and emails together.</dd></div>
-            </dl>
-          </article>
-          <article class="card persona persona--lite" data-reveal>
-            <div class="persona__top"><span class="persona__badge" aria-hidden="true">CM</span><h3 class="persona__name">Collections Manager</h3></div>
-            <dl>
-              <div><dt>Responsibility</dt><dd>Manages collection strategy and team performance.</dd></div>
-              <div><dt>Key goal</dt><dd>See portfolio risk and act on trends.</dd></div>
-              <div><dt>Pain point</dt><dd>Reports that arrive late and need manual assembly.</dd></div>
-              <div><dt>Design response</dt><dd>Summary dashboards and scheduled reports.</dd></div>
-            </dl>
-          </article>
+        <div class="folds">
+          <p class="kick">Supporting detail</p>
+          <details class="fold" id="personas">
+            <summary class="fold__sum"><span class="fold__text"><span class="fold__t">Users and personas</span><span class="fold__d">Four roles, and what each one needed from the design</span></span><span class="fold__icon" aria-hidden="true"></span></summary>
+            <div class="fold__body">
+              <h3 class="h3">Four roles. Two at the centre of Cash Application.</h3>
+              <div class="g4">
+                <article class="card persona persona--primary">
+                  <div class="persona__top"><span class="persona__badge" aria-hidden="true">CA</span><h4 class="persona__name">Cash Application Analyst</h4><span class="persona__flag">Primary</span></div>
+                  <dl>
+                    <div><dt>Responsibility</dt><dd>Applies incoming payments to the right open invoices.</dd></div>
+                    <div><dt>Key goal</dt><dd>Post accurate matches quickly and clear the queue.</dd></div>
+                    <div><dt>Pain point</dt><dd>Comparing statements, remittances and open AR across screens.</dd></div>
+                    <div><dt>Design response</dt><dd>One statement view with matching evidence side by side and clear next actions.</dd></div>
+                  </dl>
+                </article>
+                <article class="card persona persona--primary">
+                  <div class="persona__top"><span class="persona__badge" aria-hidden="true">TL</span><h4 class="persona__name">Team Lead</h4><span class="persona__flag">Primary</span></div>
+                  <dl>
+                    <div><dt>Responsibility</dt><dd>Oversees the team’s queue, workload and exceptions.</dd></div>
+                    <div><dt>Key goal</dt><dd>Keep work moving and catch problems early.</dd></div>
+                    <div><dt>Pain point</dt><dd>No single view of queue health or where work is stuck.</dd></div>
+                    <div><dt>Design response</dt><dd>Queue-level status and indicators, with drill-down into individual cases.</dd></div>
+                  </dl>
+                </article>
+                <article class="card persona persona--lite">
+                  <div class="persona__top"><span class="persona__badge" aria-hidden="true">CO</span><h4 class="persona__name">Collector</h4></div>
+                  <dl>
+                    <div><dt>Responsibility</dt><dd>Follows up with customers on outstanding payments.</dd></div>
+                    <div><dt>Key goal</dt><dd>Know which accounts to contact next, and why.</dd></div>
+                    <div><dt>Pain point</dt><dd>Account history and communication spread across tools.</dd></div>
+                    <div><dt>Design response</dt><dd>A task list and account view that bring context and emails together.</dd></div>
+                  </dl>
+                </article>
+                <article class="card persona persona--lite">
+                  <div class="persona__top"><span class="persona__badge" aria-hidden="true">CM</span><h4 class="persona__name">Collections Manager</h4></div>
+                  <dl>
+                    <div><dt>Responsibility</dt><dd>Manages collection strategy and team performance.</dd></div>
+                    <div><dt>Key goal</dt><dd>See portfolio risk and act on trends.</dd></div>
+                    <div><dt>Pain point</dt><dd>Reports that arrive late and need manual assembly.</dd></div>
+                    <div><dt>Design response</dt><dd>Summary dashboards and scheduled reports.</dd></div>
+                  </dl>
+                </article>
+              </div>
+              <p class="footnote">Persona summaries are derived from platform workflows and requirements, not formal user-interview profiles.</p>
+            </div>
+          </details>
+          <details class="fold" id="discovery">
+            <summary class="fold__sum"><span class="fold__text"><span class="fold__t">Discovery</span><span class="fold__d">Three insights from requirements and business analysts</span></span><span class="fold__icon" aria-hidden="true"></span></summary>
+            <div class="fold__body">
+              <h3 class="h3">Understand the process before designing the screen.</h3>
+              <p class="body">I worked from business requirements and input from business analysts to understand how payments, invoices and exceptions move through the process, and where people step in.</p>
+              <div class="g3 mt-s">
+                <article class="insight"><span class="insight__n">01</span><h4 class="insight__t">Users need one connected experience.</h4><p>Statement, remittance, invoices, tickets and emails belong together, not in separate tools.</p></article>
+                <article class="insight"><span class="insight__n">02</span><h4 class="insight__t">Information must be relevant to the user’s role.</h4><p>An analyst needs record-level detail; a lead needs queue-level signals.</p></article>
+                <article class="insight"><span class="insight__n">03</span><h4 class="insight__t">Automation should simplify work, not obscure it.</h4><p>When AI matches or fails, people need to see what happened and what to do next.</p></article>
+              </div>
+            </div>
+          </details>
+          <details class="fold" id="process">
+            <summary class="fold__sum"><span class="fold__text"><span class="fold__t">Design process</span><span class="fold__d">Six steps, from reading requirements to final designs</span></span><span class="fold__icon" aria-hidden="true"></span></summary>
+            <div class="fold__body">
+              <h3 class="h3">Explore widely, validate with the people who know the process.</h3>
+              <p class="body">For Bank Statements, I explored user flows and generated high-fidelity UI screens, validated the concepts with business analysts, and incorporated selected ideas into the final designs.</p>
+              <ol class="timeline">
+                <li><span class="timeline__n">01</span><b>Discover</b><span>Read requirements and walk through the process with BAs.</span></li>
+                <li><span class="timeline__n">02</span><b>Define</b><span>Agree on roles, tasks and exception types.</span></li>
+                <li class="is-focus"><span class="timeline__n">03</span><b>Structure</b><span>Map Bank Statement user flows.</span></li>
+                <li class="is-focus"><span class="timeline__n">04</span><b>Design</b><span>Generate high-fidelity UI explorations.</span></li>
+                <li class="is-focus"><span class="timeline__n">05</span><b>Validate</b><span>Review concepts with business analysts.</span></li>
+                <li><span class="timeline__n">06</span><b>Refine</b><span>Fold selected ideas into the final designs.</span></li>
+              </ol>
+            </div>
+          </details>
         </div>
-        <p class="footnote">Persona summaries are derived from platform workflows and requirements, not formal user-interview profiles.</p>
       </div>
     </section>
 
-    <!-- ===================== 05 DISCOVERY & REQUIREMENTS ===================== -->
-    <section class="s s--night" id="discovery" data-chapter="05" aria-labelledby="h-05">
+    <!-- ===================== 03 MATCHING ===================== -->
+    <section class="s s--white" id="cash-app" data-chapter="03" aria-labelledby="h-03">
       <div class="container">
-        <div class="s-head"><span class="s-head__label">Discovery &amp; requirements</span><span class="s-head__num">05 / 12</span></div>
+        <div class="s-head"><span class="s-head__label">Cash Application: matching</span><span class="s-head__num">03 / 07</span></div>
         <div class="g2">
-          <h2 class="h2" id="h-05" data-reveal>Understand the process <em>before designing the screen.</em></h2>
-          <p class="lede" data-reveal>I worked from business requirements and input from business analysts to understand how payments, invoices and exceptions move through the process, and where people step in.</p>
+          <h2 class="h2" id="h-03" data-reveal>AI matches what it can. <em>People get clarity and speed for the rest.</em></h2>
+          <p class="lede" data-reveal>Cash Application means matching incoming payments to open invoices. Where AI can’t, a person needs to understand why and fix it quickly.</p>
         </div>
-        <div class="g3 mt-m">
-          <article class="insight" data-reveal><span class="insight__n">01</span><h3 class="insight__t">Users need one connected experience.</h3><p>Statement, remittance, invoices, tickets and emails belong together, not in separate tools.</p></article>
-          <article class="insight" data-reveal><span class="insight__n">02</span><h3 class="insight__t">Information must be relevant to the user’s role.</h3><p>An analyst needs record-level detail; a lead needs queue-level signals.</p></article>
-          <article class="insight" data-reveal><span class="insight__n">03</span><h3 class="insight__t">Automation should simplify work, not obscure it.</h3><p>When AI matches or fails, people need to see what happened and what to do next.</p></article>
-        </div>
-      </div>
-    </section>
-
-    <!-- ===================== 06 OTC CASH APPLICATION ===================== -->
-    <section class="s s--white" id="cash-app" data-chapter="06" aria-labelledby="h-06">
-      <div class="container">
-        <div class="s-head"><span class="s-head__label">OTC Cash Application</span><span class="s-head__num">06 / 12</span></div>
-        <div class="g2">
-          <h2 class="h2" id="h-06" data-reveal>AI matches what it can. <em>People get clarity and speed for the rest.</em></h2>
-          <div data-reveal>
-            <p class="lede">Cash Application means matching incoming payments to open invoices.</p>
-            <p class="body">Where matching is automatic, AI does the work. Where it fails, a person needs to understand why and fix it quickly. I was part of the design team for these Cash Application features.</p>
-          </div>
-        </div>
-
-        <!-- a) Bank statement -->
-        <article class="sub" aria-labelledby="h-06a">
-          <div class="sub__head"><span class="sub__k">a</span><h3 class="sub__t" id="h-06a">Bank statement ingestion and details</h3></div>
-          <dl class="dec" data-reveal>
-            <div><dt>Problem</dt><dd>Bank statements arrive in volume, and analysts need to see at a glance which lines are matched, in progress or need attention.</dd></div>
-            <div class="dec__decision"><dt>Design response</dt><dd>A customer-level work queue with headline indicators on top, tabs for related records, and a statement table with status and matching chips plus a pinned action column.</dd></div>
-            <div><dt>Why it matters</dt><dd>Analysts can triage from one view instead of opening each statement to find out what state it is in.</dd></div>
-          </dl>
+        <dl class="dec mt-s" data-reveal>
+          <div><dt>Problem</dt><dd>Matching combines 3-way logic (bank statement, remittance advice, open AR), 2-way logic (bank statement, open AR) and fuzzy matching. Analysts need to trust and verify the result.</dd></div>
+          <div class="dec__decision"><dt>Design response</dt><dd>A summary row shows matching type, match count, variance and matched total. Below it sits the evidence: open AR beside remittance advice for 3-way, an editable AR list for 2-way.</dd></div>
+          <div><dt>Why it matters</dt><dd>Verification becomes a quick visual check, and corrections happen in place before posting.</dd></div>
+        </dl>
+        <div class="g2 mt-m">
           <figure class="shot" data-reveal>
-            <button class="shot__frame" type="button" data-zoom data-title="Bank statement work queue">
-              <img src="assets/screens/bank-statement.png" width="1440" height="900" loading="lazy" decoding="async" alt="Customer work queue for bank statements: a strip of indicators for auto-match rate, cash applied, unapplied cash and suspense amount; tabs for invoices, tickets, emails, remittance advice and transactions; and a table of statements with bank, currency, amount, status and a pinned Take action column.">
+            <button class="shot__frame" type="button" data-zoom data-title="3-way matching">
+              <img src="assets/screens/three-way-matching.png" width="1440" height="900" loading="lazy" decoding="async" alt="Statement detail marked Ready for Validation with a 3-way match: a summary row with amount, matching type, match count, variance and matched total, and two tables below comparing open AR invoices with remittance advice lines. Report Issue, Edit and Post actions sit top right.">
               <span class="zoom-hint">View full size ↗</span>
             </button>
-            <figcaption><span class="shot__label">Statement work queue</span><span class="shot__title">Status, matching type and next action on every line</span></figcaption>
+            <figcaption><span class="shot__label">3-way matching</span><span class="shot__title">Open AR and remittance advice side by side</span></figcaption>
           </figure>
-        </article>
-
-        <!-- b) Automated matching -->
-        <article class="sub" aria-labelledby="h-06b">
-          <div class="sub__head"><span class="sub__k">b</span><h3 class="sub__t" id="h-06b">Automated matching</h3></div>
-          <dl class="dec" data-reveal>
-            <div><dt>Problem</dt><dd>Matching uses 3-way logic (bank statement, remittance advice and open AR), 2-way logic (bank statement and open AR) and fuzzy matching for imperfect data. Analysts need to trust and verify the result.</dd></div>
-            <div class="dec__decision"><dt>Design response</dt><dd>A summary row shows matching type, match count, variance and matched total. The evidence sits underneath: open AR and remittance advice side by side for 3-way, and an editable AR list for 2-way.</dd></div>
-            <div><dt>Why it matters</dt><dd>Verification becomes a quick visual check, and corrections happen in place before posting.</dd></div>
-          </dl>
-          <div class="g2">
-            <figure class="shot" data-reveal>
-              <button class="shot__frame" type="button" data-zoom data-title="3-way matching">
-                <img src="assets/screens/three-way-matching.png" width="1440" height="900" loading="lazy" decoding="async" alt="Statement detail marked Ready for Validation with a 3-way match: a summary row with amount, matching type, match count, variance and matched total, and two tables below comparing open AR invoices with remittance advice lines. Report Issue, Edit and Post actions sit top right.">
-                <span class="zoom-hint">View full size ↗</span>
-              </button>
-              <figcaption><span class="shot__label">3-way matching</span><span class="shot__title">Open AR and remittance advice side by side</span></figcaption>
-            </figure>
-            <figure class="shot" data-reveal>
-              <button class="shot__frame" type="button" data-zoom data-title="2-way matching">
-                <img src="assets/screens/two-way-matching.png" width="1441" height="900" loading="lazy" decoding="async" alt="Statement detail in edit mode with a 2-way match: the open AR table is outlined as editable, with checkboxes, delete icons and an Add AR button, and Cancel, Save and Post actions at the top.">
-                <span class="zoom-hint">View full size ↗</span>
-              </button>
-              <figcaption><span class="shot__label">2-way matching</span><span class="shot__title">Edit the AR lines before posting</span></figcaption>
-            </figure>
-          </div>
-        </article>
-
-        <!-- c) Exception handling -->
-        <article class="sub" aria-labelledby="h-06c">
-          <div class="sub__head"><span class="sub__k">c</span><h3 class="sub__t" id="h-06c">Exception handling</h3></div>
-          <dl class="dec" data-reveal>
-            <div><dt>Problem</dt><dd>Exceptions are where people spend their time, and each type needs different information and a different resolution.</dd></div>
-            <div class="dec__decision"><dt>Design response</dt><dd>Each exception type gets a clear status and a focused resolution space, such as a variance allocation panel for partial payments or a prompt to record a decision when an agent fails.</dd></div>
-            <div><dt>Why it matters</dt><dd>People resolve the exception in context instead of rebuilding the story from several systems.</dd></div>
-          </dl>
-          <ul class="exc" data-reveal aria-label="Exception types">
-            <li><b>Agentic matching failure</b><span>The agent couldn’t complete a match and hands the case to a person.</span></li>
-            <li><b>Deductions</b><span>The customer paid less and gave a reason, such as a claim or discount.</span></li>
-            <li><b>Payment variances</b><span>The paid amount differs from the invoice total.</span></li>
-            <li><b>Unapplied cash</b><span>Money arrived but couldn’t be linked to an invoice yet.</span></li>
-            <li><b>Advance payments</b><span>Payment arrived before the invoice exists.</span></li>
-            <li><b>Rejected payments</b><span>The payment was returned or failed, for example a returned cheque.</span></li>
-            <li><b>Auto debit</b><span>Direct debits that need their own matching and confirmation path.</span></li>
-          </ul>
           <figure class="shot" data-reveal>
-            <button class="shot__frame" type="button" data-zoom data-title="Partial payment and variance allocation">
-              <img src="assets/screens/partial-payment-variance.png" width="1441" height="900" loading="lazy" decoding="async" alt="Statement marked Partial Payment in edit mode: editable open AR and remittance advice tables side by side, and a Variance Allocation row below with customer number, variance amount, deduction reason, reason category and reason code fields.">
+            <button class="shot__frame" type="button" data-zoom data-title="2-way matching">
+              <img src="assets/screens/two-way-matching.png" width="1441" height="900" loading="lazy" decoding="async" alt="Statement detail in edit mode with a 2-way match: the open AR table is outlined as editable, with checkboxes, delete icons and an Add AR button, and Cancel, Save and Post actions at the top.">
               <span class="zoom-hint">View full size ↗</span>
             </button>
-            <figcaption><span class="shot__label">Partial payment</span><span class="shot__title">Allocate the variance with a reason, then post</span></figcaption>
+            <figcaption><span class="shot__label">2-way matching</span><span class="shot__title">Edit the AR lines before posting</span></figcaption>
           </figure>
-          <div class="g2 mt-m">
-            <figure class="shot" data-reveal>
-              <button class="shot__frame" type="button" data-zoom data-title="Agentic failure summary">
-                <img src="assets/screens/customer-ai-recommendation.png" width="1440" height="900" loading="lazy" decoding="async" alt="Customer account view with an Agentic Failure Summary banner explaining that the agent couldn’t follow the collection strategy, links to customer logs and the agent huddle, and an Accept action; below are cards for outstanding, overdue, disputes, promises and unallocated cash, and ageing buckets.">
-                <span class="zoom-hint">View full size ↗</span>
-              </button>
-              <figcaption><span class="shot__label">Agentic failure · account view</span><span class="shot__title">Say what failed and where to look</span></figcaption>
-            </figure>
-            <figure class="shot" data-reveal>
-              <button class="shot__frame" type="button" data-zoom data-title="Recording the human decision">
-                <img src="assets/screens/agent-fallout.jpg" width="2880" height="1800" loading="lazy" decoding="async" alt="Dialog titled Add Comment for Agentic Failure: it confirms the chosen response, Email follow up, shows the fallout scenario, Agent is unable to follow collection strategy, and has a comments field with Clear and Submit buttons.">
-                <span class="zoom-hint">View full size ↗</span>
-              </button>
-              <figcaption><span class="shot__label">Agentic failure · decision</span><span class="shot__title">The person’s choice is recorded so the agent can learn from it</span></figcaption>
-            </figure>
-          </div>
-        </article>
-
-        <!-- d) Work queues & supporting views -->
-        <article class="sub" aria-labelledby="h-06d">
-          <div class="sub__head"><span class="sub__k">d</span><h3 class="sub__t" id="h-06d">Work queues and supporting views</h3></div>
-          <dl class="dec" data-reveal>
-            <div><dt>Problem</dt><dd>Resolving a payment often needs the remittance, the customer’s history, emails and a ticket, which used to live in separate places.</dd></div>
-            <div class="dec__decision"><dt>Design response</dt><dd>Work queues, remittance advice details, customer account views, transaction history, tickets and notifications connect from the same record, with AI summaries at the top of long threads.</dd></div>
-            <div><dt>Why it matters</dt><dd>People keep their context while they move from finding a problem to fixing it.</dd></div>
-          </dl>
-          <div class="g2">
-            <figure class="shot" data-reveal>
-              <button class="shot__frame" type="button" data-zoom data-title="My Tasks work queue">
-                <img src="assets/screens/collector-my-tasks.png" width="1440" height="900" loading="lazy" decoding="async" alt="My Tasks queue with tabs for aggregated, trainings, collections and disputes and deductions, status filters, a pending-task count, and task rows showing status, due date and Escalate and Accept actions.">
-                <span class="zoom-hint">View full size ↗</span>
-              </button>
-              <figcaption><span class="shot__label">Work queue</span><span class="shot__title">Tasks with status, urgency and a clear next step</span></figcaption>
-            </figure>
-            <figure class="shot" data-reveal>
-              <button class="shot__frame" type="button" data-zoom data-title="Customer emails">
-                <img src="assets/screens/customer-emails.png" width="1440" height="900" loading="lazy" decoding="async" alt="Emails tab on a customer work queue: an inbox list on the left and an open message on the right with a sentiment tag, an AI-generated email summary, and a Reply using an Agentic email option.">
-                <span class="zoom-hint">View full size ↗</span>
-              </button>
-              <figcaption><span class="shot__label">Customer emails</span><span class="shot__title">An AI summary before the full thread</span></figcaption>
-            </figure>
-            <figure class="shot" data-reveal>
-              <button class="shot__frame" type="button" data-zoom data-title="Ticket details">
-                <img src="assets/screens/ticket-email.png" width="1440" height="900" loading="lazy" decoding="async" alt="Ticket details page: basic ticket fields such as category, sub-category, priority, status and total amount, linked child tickets, an AI ticket summary, and a transaction activity area with inbox, sent and drafts tabs and an email draft with an Ask AI to re-write option.">
-                <span class="zoom-hint">View full size ↗</span>
-              </button>
-              <figcaption><span class="shot__label">Ticket handling</span><span class="shot__title">Ticket, summary and communication in one place</span></figcaption>
-            </figure>
-            <figure class="shot" data-reveal>
-              <button class="shot__frame" type="button" data-zoom data-title="Edit ticket">
-                <img src="assets/screens/edit-ticket.jpg" width="2880" height="1794" loading="lazy" decoding="async" alt="Edit Ticket dialog in review status with a three-column form: ticket ID, creation date, category, reason, sub-category, status, summary, customer number and name, source, priority, email template, call outcome status, comments, created by and assign to, with a Save button.">
-                <span class="zoom-hint">View full size ↗</span>
-              </button>
-              <figcaption><span class="shot__label">Ticket creation &amp; editing</span><span class="shot__title">Required fields grouped in reading order</span></figcaption>
-            </figure>
-          </div>
-        </article>
-
-        <!-- e) Persona journeys -->
-        <article class="sub" aria-labelledby="h-06e">
-          <div class="sub__head"><span class="sub__k">e</span><h3 class="sub__t" id="h-06e">Persona journeys</h3></div>
-          <div class="journey" data-reveal>
-            <p class="journey__who"><span>Primary</span>Cash Application Analyst</p>
-            <ol class="journey__track" tabindex="0" aria-label="Analyst journey">
-              <li class="journey__step"><b>Review statement</b><span>Open the statement from the work queue.</span></li>
-              <li class="journey__step"><b>Check auto-matches</b><span>Verify matching type, variance and evidence.</span></li>
-              <li class="journey__step"><b>Resolve exceptions</b><span>Allocate variances or fix the AR lines.</span></li>
-              <li class="journey__step"><b>Raise a ticket</b><span>When data is missing or wrong.</span></li>
-              <li class="journey__step"><b>Confirm</b><span>Post the match.</span></li>
-            </ol>
-          </div>
-          <div class="journey" data-reveal>
-            <p class="journey__who"><span>Primary</span>Team Lead</p>
-            <ol class="journey__track" tabindex="0" aria-label="Team Lead journey">
-              <li class="journey__step"><b>Monitor the queue</b><span>Watch status and workload across the team.</span></li>
-              <li class="journey__step"><b>Review exceptions</b><span>Drill into cases that are stuck.</span></li>
-              <li class="journey__step"><b>Escalate</b><span>Reassign or escalate where needed.</span></li>
-            </ol>
-          </div>
-        </article>
+        </div>
       </div>
     </section>
 
-    <!-- ===================== 07 DESIGN PROCESS ===================== -->
-    <section class="s s--night" id="process" data-chapter="07" aria-labelledby="h-07">
+    <!-- ===================== 04 EXCEPTIONS ===================== -->
+    <section class="s s--paper" id="exceptions" data-chapter="04" aria-labelledby="h-04">
       <div class="container">
-        <div class="s-head"><span class="s-head__label">Design process</span><span class="s-head__num">07 / 12</span></div>
-        <h2 class="h2" id="h-07" data-reveal>Explore widely, <em>validate with the people who know the process.</em></h2>
-        <ol class="timeline" data-reveal>
-          <li><span class="timeline__n">01</span><b>Discover</b><span>Read requirements and walk through the process with BAs.</span></li>
-          <li><span class="timeline__n">02</span><b>Define</b><span>Agree on roles, tasks and exception types.</span></li>
-          <li class="is-focus"><span class="timeline__n">03</span><b>Structure</b><span>Map Bank Statement user flows.</span></li>
-          <li class="is-focus"><span class="timeline__n">04</span><b>Design</b><span>Generate high-fidelity UI explorations.</span></li>
-          <li class="is-focus"><span class="timeline__n">05</span><b>Validate</b><span>Review concepts with business analysts.</span></li>
-          <li><span class="timeline__n">06</span><b>Refine</b><span>Fold selected ideas into the final designs.</span></li>
-        </ol>
-        <p class="lede mt-m" data-reveal>For Bank Statements, I explored user flows and generated high-fidelity UI screens, validated the concepts with business analysts, and incorporated selected ideas into the final designs.</p>
+        <div class="s-head"><span class="s-head__label">Cash Application: exceptions</span><span class="s-head__num">04 / 07</span></div>
+        <h2 class="h2" id="h-04" data-reveal>Exceptions are <em>where people spend their time.</em></h2>
+        <dl class="dec mt-s" data-reveal>
+          <div><dt>Problem</dt><dd>Each exception type needs different information and a different resolution.</dd></div>
+          <div class="dec__decision"><dt>Design response</dt><dd>A clear status and a focused space to resolve each type, such as a variance allocation panel for partial payments, or a prompt to record a decision when an agent fails.</dd></div>
+          <div><dt>Why it matters</dt><dd>People resolve the exception in context instead of rebuilding the story from several systems.</dd></div>
+        </dl>
+        <figure class="shot mt-m" data-reveal>
+          <button class="shot__frame" type="button" data-zoom data-title="Partial payment and variance allocation">
+            <img src="assets/screens/partial-payment-variance.png" width="1441" height="900" loading="lazy" decoding="async" alt="Statement marked Partial Payment in edit mode: editable open AR and remittance advice tables side by side, and a Variance Allocation row below with customer number, variance amount, deduction reason, reason category and reason code fields.">
+            <span class="zoom-hint">View full size ↗</span>
+          </button>
+          <figcaption><span class="shot__label">Partial payment</span><span class="shot__title">Allocate the variance with a reason, then post</span></figcaption>
+        </figure>
+        <div class="g2 mt-m">
+          <figure class="shot" data-reveal>
+            <button class="shot__frame" type="button" data-zoom data-title="Agentic failure summary">
+              <img src="assets/screens/customer-ai-recommendation.png" width="1440" height="900" loading="lazy" decoding="async" alt="Customer account view with an Agentic Failure Summary banner explaining that the agent couldn’t follow the collection strategy, links to customer logs and the agent huddle, and an Accept action; below are cards for outstanding, overdue, disputes, promises and unallocated cash, and ageing buckets.">
+              <span class="zoom-hint">View full size ↗</span>
+            </button>
+            <figcaption><span class="shot__label">Agentic failure · account view</span><span class="shot__title">Say what failed and where to look</span></figcaption>
+          </figure>
+          <figure class="shot" data-reveal>
+            <button class="shot__frame" type="button" data-zoom data-title="Recording the human decision">
+              <img src="assets/screens/agent-fallout.jpg" width="2880" height="1800" loading="lazy" decoding="async" alt="Dialog titled Add Comment for Agentic Failure: it confirms the chosen response, Email follow up, shows the fallout scenario, Agent is unable to follow collection strategy, and has a comments field with Clear and Submit buttons.">
+              <span class="zoom-hint">View full size ↗</span>
+            </button>
+            <figcaption><span class="shot__label">Agentic failure · decision</span><span class="shot__title">The person’s choice is recorded so the agent can learn from it</span></figcaption>
+          </figure>
+        </div>
+        <div class="folds">
+          <p class="kick">Supporting detail</p>
+          <details class="fold" id="exception-types">
+            <summary class="fold__sum"><span class="fold__text"><span class="fold__t">Exception types</span><span class="fold__d">The seven types and what each one means</span></span><span class="fold__icon" aria-hidden="true"></span></summary>
+            <div class="fold__body">
+              <h3 class="h3">Exception types</h3>
+              <ul class="exc" aria-label="Exception types">
+                <li><b>Agentic matching failure</b><span>The agent couldn’t complete a match and hands the case to a person.</span></li>
+                <li><b>Deductions</b><span>The customer paid less and gave a reason, such as a claim or discount.</span></li>
+                <li><b>Payment variances</b><span>The paid amount differs from the invoice total.</span></li>
+                <li><b>Unapplied cash</b><span>Money arrived but couldn’t be linked to an invoice yet.</span></li>
+                <li><b>Advance payments</b><span>Payment arrived before the invoice exists.</span></li>
+                <li><b>Rejected payments</b><span>The payment was returned or failed, for example a returned cheque.</span></li>
+                <li><b>Auto debit</b><span>Direct debits that need their own matching and confirmation path.</span></li>
+              </ul>
+            </div>
+          </details>
+          <details class="fold" id="queues">
+            <summary class="fold__sum"><span class="fold__text"><span class="fold__t">Queues and supporting views</span><span class="fold__d">Statement queue, tasks, emails and tickets, in five screens</span></span><span class="fold__icon" aria-hidden="true"></span></summary>
+            <div class="fold__body">
+              <h3 class="h3">Bank statement ingestion and details</h3>
+              <dl class="dec">
+                          <div><dt>Problem</dt><dd>Bank statements arrive in volume, and analysts need to see at a glance which lines are matched, in progress or need attention.</dd></div>
+                          <div class="dec__decision"><dt>Design response</dt><dd>A customer-level work queue with headline indicators on top, tabs for related records, and a statement table with status and matching chips plus a pinned action column.</dd></div>
+                          <div><dt>Why it matters</dt><dd>Analysts can triage from one view instead of opening each statement to find out what state it is in.</dd></div>
+                        </dl>
+              <figure class="shot mt-s">
+                <button class="shot__frame" type="button" data-zoom data-title="Bank statement work queue">
+                  <img src="assets/screens/bank-statement.png" width="1440" height="900" loading="lazy" decoding="async" alt="Customer work queue for bank statements: a strip of indicators for auto-match rate, cash applied, unapplied cash and suspense amount; tabs for invoices, tickets, emails, remittance advice and transactions; and a table of statements with bank, currency, amount, status and a pinned Take action column.">
+                  <span class="zoom-hint">View full size ↗</span>
+                </button>
+                <figcaption><span class="shot__label">Statement work queue</span><span class="shot__title">Status, matching type and next action on every line</span></figcaption>
+              </figure>
+              <h3 class="h3 mt-m">Work queues and supporting views</h3>
+              <dl class="dec">
+                          <div><dt>Problem</dt><dd>Resolving a payment often needs the remittance, the customer’s history, emails and a ticket, which used to live in separate places.</dd></div>
+                          <div class="dec__decision"><dt>Design response</dt><dd>Work queues, remittance advice details, customer account views, transaction history, tickets and notifications connect from the same record, with AI summaries at the top of long threads.</dd></div>
+                          <div><dt>Why it matters</dt><dd>People keep their context while they move from finding a problem to fixing it.</dd></div>
+                        </dl>
+              <div class="g2 mt-s">
+                <figure class="shot">
+                  <button class="shot__frame" type="button" data-zoom data-title="My Tasks work queue">
+                    <img src="assets/screens/collector-my-tasks.png" width="1440" height="900" loading="lazy" decoding="async" alt="My Tasks queue with tabs for aggregated, trainings, collections and disputes and deductions, status filters, a pending-task count, and task rows showing status, due date and Escalate and Accept actions.">
+                    <span class="zoom-hint">View full size ↗</span>
+                  </button>
+                  <figcaption><span class="shot__label">Work queue</span><span class="shot__title">Tasks with status, urgency and a clear next step</span></figcaption>
+                </figure>
+                <figure class="shot">
+                  <button class="shot__frame" type="button" data-zoom data-title="Customer emails">
+                    <img src="assets/screens/customer-emails.png" width="1440" height="900" loading="lazy" decoding="async" alt="Emails tab on a customer work queue: an inbox list on the left and an open message on the right with a sentiment tag, an AI-generated email summary, and a Reply using an Agentic email option.">
+                    <span class="zoom-hint">View full size ↗</span>
+                  </button>
+                  <figcaption><span class="shot__label">Customer emails</span><span class="shot__title">An AI summary before the full thread</span></figcaption>
+                </figure>
+                <figure class="shot">
+                  <button class="shot__frame" type="button" data-zoom data-title="Ticket details">
+                    <img src="assets/screens/ticket-email.png" width="1440" height="900" loading="lazy" decoding="async" alt="Ticket details page: basic ticket fields such as category, sub-category, priority, status and total amount, linked child tickets, an AI ticket summary, and a transaction activity area with inbox, sent and drafts tabs and an email draft with an Ask AI to re-write option.">
+                    <span class="zoom-hint">View full size ↗</span>
+                  </button>
+                  <figcaption><span class="shot__label">Ticket handling</span><span class="shot__title">Ticket, summary and communication in one place</span></figcaption>
+                </figure>
+                <figure class="shot">
+                  <button class="shot__frame" type="button" data-zoom data-title="Edit ticket">
+                    <img src="assets/screens/edit-ticket.jpg" width="2880" height="1794" loading="lazy" decoding="async" alt="Edit Ticket dialog in review status with a three-column form: ticket ID, creation date, category, reason, sub-category, status, summary, customer number and name, source, priority, email template, call outcome status, comments, created by and assign to, with a Save button.">
+                    <span class="zoom-hint">View full size ↗</span>
+                  </button>
+                  <figcaption><span class="shot__label">Ticket creation &amp; editing</span><span class="shot__title">Required fields grouped in reading order</span></figcaption>
+                </figure>
+              </div>
+            </div>
+          </details>
+          <details class="fold" id="journeys">
+            <summary class="fold__sum"><span class="fold__text"><span class="fold__t">Persona journeys</span><span class="fold__d">How an analyst and a team lead move through a case</span></span><span class="fold__icon" aria-hidden="true"></span></summary>
+            <div class="fold__body">
+              <h3 class="h3">Persona journeys</h3>
+              <div class="journey">
+                <p class="journey__who"><span>Primary</span>Cash Application Analyst</p>
+                <ol class="journey__track" tabindex="0" aria-label="Analyst journey">
+                  <li class="journey__step"><b>Review statement</b><span>Open the statement from the work queue.</span></li>
+                  <li class="journey__step"><b>Check auto-matches</b><span>Verify matching type, variance and evidence.</span></li>
+                  <li class="journey__step"><b>Resolve exceptions</b><span>Allocate variances or fix the AR lines.</span></li>
+                  <li class="journey__step"><b>Raise a ticket</b><span>When data is missing or wrong.</span></li>
+                  <li class="journey__step"><b>Confirm</b><span>Post the match.</span></li>
+                </ol>
+              </div>
+              <div class="journey">
+                <p class="journey__who"><span>Primary</span>Team Lead</p>
+                <ol class="journey__track" tabindex="0" aria-label="Team Lead journey">
+                  <li class="journey__step"><b>Monitor the queue</b><span>Watch status and workload across the team.</span></li>
+                  <li class="journey__step"><b>Review exceptions</b><span>Drill into cases that are stuck.</span></li>
+                  <li class="journey__step"><b>Escalate</b><span>Reassign or escalate where needed.</span></li>
+                </ol>
+              </div>
+            </div>
+          </details>
+        </div>
       </div>
     </section>
 
-    <!-- ===================== 08 WORKFLOW MONITORING ===================== -->
-    <section class="s s--white" id="monitoring" data-chapter="08" aria-labelledby="h-08">
+    <!-- ===================== 05 WORKFLOW MONITORING ===================== -->
+    <section class="s s--white" id="monitoring" data-chapter="05" aria-labelledby="h-05">
       <div class="container">
-        <div class="s-head"><span class="s-head__label">Enterprise workflow monitoring</span><span class="s-head__num">08 / 12</span></div>
-        <h2 class="h2" id="h-08" data-reveal>Supervising AI-driven work <em>needs visibility, not just results.</em></h2>
+        <div class="s-head"><span class="s-head__label">Workflow monitoring</span><span class="s-head__num">05 / 07</span></div>
+        <h2 class="h2" id="h-05" data-reveal>Supervising AI-driven work <em>needs visibility, not just results.</em></h2>
         <dl class="dec mt-s" data-reveal>
           <div><dt>Problem</dt><dd>When agents run parts of a workflow, people can’t supervise what they can’t see: progress, health, issues and who did what.</dd></div>
-          <div class="dec__decision"><dt>Design response</dt><dd>A workflow overview with health indicators, case-level drill-downs, execution tracking and traceability, so issues surface early and every step can be followed.</dd></div>
-          <div><dt>Why it matters</dt><dd>Supervisors can trust the automation because they can check it, and step in where it goes wrong.</dd></div>
+          <div class="dec__decision"><dt>Design response</dt><dd>A workflow overview with health indicators, case-level drill-downs, execution tracking and traceability.</dd></div>
+          <div><dt>Why it matters</dt><dd>Issues surface early, and supervisors can check the automation and step in where it goes wrong.</dd></div>
         </dl>
         <div class="g2 mt-m">
           <figure class="vid" data-reveal>
@@ -456,7 +432,7 @@
                 Your browser can’t play this video. It shows the Agentic Huddle panel, where agents log each step they complete.
               </video>
             </div>
-            <figcaption><span class="shot__label">Execution tracking · Team work</span><span class="shot__title">Agentic Huddle: each agent’s steps, as they happen</span><span class="shot__desc">A helpdesk agent and an email agent log what they assessed, decided and drafted, with timestamps and a replay option.</span></figcaption>
+            <figcaption><span class="shot__label">Execution tracking · Team work</span><span class="shot__title">Agentic Huddle: each agent’s steps, as they happen</span><span class="shot__desc">A helpdesk agent and an email agent log what they assessed, decided and drafted, with timestamps and replay.</span></figcaption>
           </figure>
           <figure class="shot" data-reveal>
             <button class="shot__frame" type="button" data-zoom data-title="Summary dashboard">
@@ -469,129 +445,115 @@
       </div>
     </section>
 
-    <!-- ===================== 09 TABLES & COMPONENTS ===================== -->
-    <section class="s s--paper" id="components" data-chapter="09" aria-labelledby="h-09">
+    <!-- ===================== 06 SHARED UI & QUALITY ===================== -->
+    <section class="s s--paper" id="shared" data-chapter="06" aria-labelledby="h-06">
       <div class="container">
-        <div class="s-head"><span class="s-head__label">Design system: tables &amp; components</span><span class="s-head__num">09 / 12</span></div>
+        <div class="s-head"><span class="s-head__label">Shared UI &amp; quality</span><span class="s-head__num">06 / 07</span></div>
         <div class="g2">
-          <h2 class="h2" id="h-09" data-reveal>Dense data, <em>still easy to scan.</em></h2>
-          <p class="lede" data-reveal>Enterprise tables carry most of the work in SynOps. I designed them around header hierarchy, grouping, status indicators, row actions, spacing and interaction states, plus the small reusable components around them: buttons, status chips, icons, dropdowns and form controls.</p>
+          <h2 class="h2" id="h-06" data-reveal>Dense data, <em>still easy to scan.</em></h2>
+          <p class="lede" data-reveal>I also designed the tables, small components and landing page shared across SynOps, and contributed to UX audits of the built screens.</p>
         </div>
-        <figure class="shot mt-m" data-reveal>
-          <button class="shot__frame" type="button" data-zoom data-title="Reports table">
-            <img src="assets/screens/manage-reports.png" width="1440" height="900" loading="lazy" decoding="async" alt="Reports table with All and Favorites tabs, filter dropdowns, and columns for report name, created by, generated date, schedule frequency, next schedule date and status chips such as Generating, Completed and Failed, with download and more actions on each row and a toast confirming a report is being generated.">
-            <span class="mark" style="--x: 6.6%; --y: 25%" aria-hidden="true">1</span>
-            <span class="mark" style="--x: 11.5%; --y: 31.8%" aria-hidden="true">2</span>
-            <span class="mark" style="--x: 76.4%; --y: 38.8%" aria-hidden="true">3</span>
-            <span class="mark" style="--x: 91%; --y: 31.8%" aria-hidden="true">4</span>
-            <span class="mark" style="--x: 63%; --y: 12%" aria-hidden="true">5</span>
-            <span class="zoom-hint">View full size ↗</span>
-          </button>
-          <figcaption><span class="shot__label">Annotated table</span><span class="shot__title">Reports: one table pattern, reused across the platform</span></figcaption>
-        </figure>
-        <ol class="legend legend--2" data-reveal>
-          <li><span><b>Filters</b> sit above the table as compact dropdowns, so the data stays in view.</span></li>
-          <li><span><b>Header hierarchy:</b> sortable column headers, with the key column separated from the rest.</span></li>
-          <li><span><b>Status chips</b> use colour and a text label, never colour alone.</span></li>
-          <li><span><b>Row actions</b> live in a fixed column on the right with consistent icons.</span></li>
-          <li><span><b>Feedback:</b> a toast confirms background work, like a report being generated.</span></li>
-        </ol>
-        <figure class="shot mt-l" data-reveal>
-          <button class="shot__frame" type="button" data-zoom data-title="Form components in use">
-            <img src="assets/screens/schedule-report.png" width="1440" height="900" loading="lazy" decoding="async" alt="Schedule Recurring Report side panel over a report builder: date pickers, weekday toggle chips, a repeat-every dropdown and number field, a summarised email report switch, and a searchable people picker with checkboxes, with Cancel and Save buttons.">
-            <span class="zoom-hint">View full size ↗</span>
-          </button>
-          <figcaption><span class="shot__label">Components in use</span><span class="shot__title">Date pickers, day chips, toggles, dropdowns and a people picker</span></figcaption>
-        </figure>
+        <div class="folds">
+          <p class="kick">Supporting detail</p>
+          <details class="fold" id="components">
+            <summary class="fold__sum"><span class="fold__text"><span class="fold__t">Tables and components</span><span class="fold__d">One annotated table pattern, and form components in use</span></span><span class="fold__icon" aria-hidden="true"></span></summary>
+            <div class="fold__body">
+              <h3 class="h3">Tables and components</h3>
+              <p class="body">Enterprise tables carry most of the work in SynOps. I designed them around header hierarchy, grouping, status indicators, row actions, spacing and interaction states, plus the small reusable components around them: buttons, status chips, icons, dropdowns and form controls.</p>
+              <figure class="shot mt-s">
+                <button class="shot__frame" type="button" data-zoom data-title="Reports table">
+                  <img src="assets/screens/manage-reports.png" width="1440" height="900" loading="lazy" decoding="async" alt="Reports table with All and Favorites tabs, filter dropdowns, and columns for report name, created by, generated date, schedule frequency, next schedule date and status chips such as Generating, Completed and Failed, with download and more actions on each row and a toast confirming a report is being generated.">
+                  <span class="mark" style="--x: 6.6%; --y: 25%" aria-hidden="true">1</span>
+                  <span class="mark" style="--x: 11.5%; --y: 31.8%" aria-hidden="true">2</span>
+                  <span class="mark" style="--x: 76.4%; --y: 38.8%" aria-hidden="true">3</span>
+                  <span class="mark" style="--x: 91%; --y: 31.8%" aria-hidden="true">4</span>
+                  <span class="mark" style="--x: 63%; --y: 12%" aria-hidden="true">5</span>
+                  <span class="zoom-hint">View full size ↗</span>
+                </button>
+                <figcaption><span class="shot__label">Annotated table</span><span class="shot__title">Reports: one table pattern, reused across the platform</span></figcaption>
+              </figure>
+              <ol class="legend legend--2">
+                <li><span><b>Filters</b> sit above the table as compact dropdowns, so the data stays in view.</span></li>
+                <li><span><b>Header hierarchy:</b> sortable column headers, with the key column separated from the rest.</span></li>
+                <li><span><b>Status chips</b> use colour and a text label, never colour alone.</span></li>
+                <li><span><b>Row actions</b> live in a fixed column on the right with consistent icons.</span></li>
+                <li><span><b>Feedback:</b> a toast confirms background work, like a report being generated.</span></li>
+              </ol>
+              <figure class="shot mt-m">
+                <button class="shot__frame" type="button" data-zoom data-title="Form components in use">
+                  <img src="assets/screens/schedule-report.png" width="1440" height="900" loading="lazy" decoding="async" alt="Schedule Recurring Report side panel over a report builder: date pickers, weekday toggle chips, a repeat-every dropdown and number field, a summarised email report switch, and a searchable people picker with checkboxes, with Cancel and Save buttons.">
+                  <span class="zoom-hint">View full size ↗</span>
+                </button>
+                <figcaption><span class="shot__label">Components in use</span><span class="shot__title">Date pickers, day chips, toggles, dropdowns and a people picker</span></figcaption>
+              </figure>
+            </div>
+          </details>
+          <details class="fold" id="landing">
+            <summary class="fold__sum"><span class="fold__text"><span class="fold__t">Landing page</span><span class="fold__d">Four questions the first screen answers, with a video walkthrough</span></span><span class="fold__icon" aria-hidden="true"></span></summary>
+            <div class="fold__body">
+              <h3 class="h3">The first screen should answer four questions.</h3>
+              <ol class="questions">
+                <li><span>01</span>Where am I?</li>
+                <li><span>02</span>What can I do?</li>
+                <li><span>03</span>Where should I go next?</li>
+                <li><span>04</span>What matters right now?</li>
+              </ol>
+              <figure class="vid mt-m">
+                <div class="vid__frame" style="--ar: 1600 / 998">
+                  <video controls muted playsinline preload="metadata" poster="assets/video/landing-poster.jpg" width="1600" height="998" aria-label="SynOps 2.0 landing page walkthrough">
+                    <source src="assets/video/landing-video.mp4" type="video/mp4">
+                    Your browser can’t play this video. It walks through the SynOps 2.0 landing page.
+                  </video>
+                </div>
+                <figcaption><span class="shot__label">Landing page walkthrough</span><span class="shot__title">From what SynOps is to where to start</span></figcaption>
+              </figure>
+            </div>
+          </details>
+          <details class="fold" id="quality">
+            <summary class="fold__sum"><span class="fold__text"><span class="fold__t">Validation</span><span class="fold__d">How built screens were compared with the approved designs</span></span><span class="fold__icon" aria-hidden="true"></span></summary>
+            <div class="fold__body">
+              <h3 class="h3">Design quality doesn’t end at hand-off.</h3>
+              <p class="body">I contributed to UX audit work that compared approved designs with the implemented screens. We reviewed interaction design, visual consistency and content clarity, and helped prioritise the issues by severity so the most important fixes reached the team first.</p>
+              <div class="g3 mt-s">
+                <article class="card"><span class="card__n">Interaction</span><h4 class="h4">Does it behave as designed?</h4><p class="body">States, feedback and flows checked against the approved designs.</p></article>
+                <article class="card"><span class="card__n">Visual consistency</span><h4 class="h4">Does it look like one product?</h4><p class="body">Spacing, type, colour and components compared across screens.</p></article>
+                <article class="card"><span class="card__n">Content clarity</span><h4 class="h4">Is it easy to understand?</h4><p class="body">Labels, messages and empty states reviewed for clarity.</p></article>
+              </div>
+            </div>
+          </details>
+        </div>
       </div>
     </section>
 
-    <!-- ===================== 10 LANDING PAGE ===================== -->
-    <section class="s s--white" id="landing" data-chapter="10" aria-labelledby="h-10">
+    <!-- ===================== 07 OUTCOME & LEARNINGS ===================== -->
+    <section class="s s--white" id="outcomes" data-chapter="07" aria-labelledby="h-07">
       <div class="container">
-        <div class="s-head"><span class="s-head__label">Landing page</span><span class="s-head__num">10 / 12</span></div>
-        <h2 class="h2" id="h-10" data-reveal>The first screen should <em>answer four questions.</em></h2>
-        <ol class="questions" data-reveal>
-          <li><span>01</span>Where am I?</li>
-          <li><span>02</span>What can I do?</li>
-          <li><span>03</span>Where should I go next?</li>
-          <li><span>04</span>What matters right now?</li>
-        </ol>
-        <figure class="vid mt-m" data-reveal>
-          <div class="vid__frame" style="--ar: 1600 / 998">
-            <video controls muted playsinline preload="metadata" poster="assets/video/landing-poster.jpg" width="1600" height="998" aria-label="SynOps 2.0 landing page walkthrough">
-              <source src="assets/video/landing-video.mp4" type="video/mp4">
-              Your browser can’t play this video. It walks through the SynOps 2.0 landing page.
-            </video>
-          </div>
-          <figcaption><span class="shot__label">Landing page walkthrough</span><span class="shot__title">From what SynOps is to where to start</span></figcaption>
-        </figure>
-      </div>
-    </section>
-
-    <!-- ===================== 11 VALIDATION & QUALITY ===================== -->
-    <section class="s s--paper" id="quality" data-chapter="11" aria-labelledby="h-11">
-      <div class="container">
-        <div class="s-head"><span class="s-head__label">Validation &amp; quality</span><span class="s-head__num">11 / 12</span></div>
+        <div class="s-head"><span class="s-head__label">Outcome &amp; learnings</span><span class="s-head__num">07 / 07</span></div>
         <div class="g2">
-          <h2 class="h2" id="h-11" data-reveal>Design quality <em>doesn’t end at hand-off.</em></h2>
           <div data-reveal>
-            <p class="lede">I contributed to UX audit work that compared approved designs with the implemented screens.</p>
-            <p class="body">We reviewed interaction design, visual consistency and content clarity, and helped prioritise the issues by severity so the most important fixes reached the team first.</p>
-          </div>
-        </div>
-        <div class="g3 mt-m">
-          <article class="card" data-reveal><span class="card__n">Interaction</span><h3 class="h4">Does it behave as designed?</h3><p class="body">States, feedback and flows checked against the approved designs.</p></article>
-          <article class="card" data-reveal><span class="card__n">Visual consistency</span><h3 class="h4">Does it look like one product?</h3><p class="body">Spacing, type, colour and components compared across screens.</p></article>
-          <article class="card" data-reveal><span class="card__n">Content clarity</span><h3 class="h4">Is it easy to understand?</h3><p class="body">Labels, messages and empty states reviewed for clarity.</p></article>
-        </div>
-      </div>
-    </section>
-
-    <!-- ===================== 12 OUTCOMES & LEARNINGS ===================== -->
-    <section class="s s--white" id="outcomes" data-chapter="12" aria-labelledby="h-12">
-      <div class="container">
-        <div class="s-head"><span class="s-head__label">Outcomes &amp; learnings</span><span class="s-head__num">12 / 12</span></div>
-        <h2 class="h2" id="h-12" data-reveal>A structured platform, <em>built to scale.</em></h2>
-        <div class="milestone" data-reveal><span>Launched</span><b>SynOps 2.0 is live and in use.</b></div>
-        <div class="g2 mt-m">
-          <div data-reveal>
-            <h3 class="h3">UX outcomes</h3>
-            <ul class="outlist">
-              <li>A structured platform experience across Cash Application workflows</li>
-              <li>Reusable components shared across modules</li>
-              <li>Consistent presentation of dense data in tables</li>
-              <li>A landing page that orients people on arrival</li>
-              <li>Design quality evaluated against what was built</li>
-            </ul>
+            <h2 class="h2" id="h-07">A structured platform, <em>built to scale.</em></h2>
+            <div class="milestone"><span>Launched</span><b>SynOps 2.0 is live and in use.</b></div>
           </div>
           <div class="intent" data-reveal>
-            <span class="intent__k">What SynOps 2.0 achieved</span>
+            <h3 class="intent__k">Intended benefits (not measured)</h3>
             <ul class="outlist">
-              <li>A more efficient dashboard for monitoring the work</li>
-              <li>Less manual work in day-to-day operations</li>
-              <li>AI-led processes that run efficiently and stay in sync</li>
-              <li>A foundation with room to expand to more processes</li>
+              <li>Make monitoring the work more efficient</li>
+              <li>Reduce manual work in day-to-day operations</li>
+              <li>Keep AI-led processes running efficiently and in sync</li>
+              <li>Leave room to expand to more processes</li>
             </ul>
           </div>
         </div>
+        <h3 class="h3 mt-m" data-reveal>What I learned</h3>
+        <ol class="value" data-reveal>
+          <li><span class="value__k">Understand the business process</span><span class="value__v">Cash Application only made sense once I understood how money, invoices and exceptions flow.</span></li>
+          <li><span class="value__k">Information hierarchy is critical</span><span class="value__v">In dense screens, what comes first decides whether people can act.</span></li>
+          <li><span class="value__k">Component consistency enables scale</span><span class="value__v">Shared tables and components make new modules feel familiar.</span></li>
+          <li><span class="value__k">Design quality extends beyond Figma</span><span class="value__v">Auditing built screens showed how much quality depends on implementation.</span></li>
+          <li><span class="value__k">Designing for AI changes the user’s role</span><span class="value__v">People move from doing every task to monitoring agents and handling exceptions.</span></li>
+        </ol>
       </div>
     </section>
-
-    <section class="s s--night" aria-labelledby="h-learn">
-      <div class="container">
-        <div class="s-head"><span class="s-head__label">What I learned</span><span class="s-head__num">Reflection</span></div>
-        <h2 class="h2" id="h-learn" data-reveal>Five lessons <em>I’m taking forward.</em></h2>
-        <div class="g3 mt-m">
-          <article class="learn" data-reveal><span class="learn__n">01</span><h3 class="learn__t">Understand the business process</h3><p>Cash Application only made sense once I understood how money, invoices and exceptions flow.</p></article>
-          <article class="learn" data-reveal><span class="learn__n">02</span><h3 class="learn__t">Information hierarchy is critical</h3><p>In dense screens, what comes first decides whether people can act.</p></article>
-          <article class="learn" data-reveal><span class="learn__n">03</span><h3 class="learn__t">Component consistency enables scale</h3><p>Shared tables and components let new modules feel familiar from day one.</p></article>
-          <article class="learn" data-reveal><span class="learn__n">04</span><h3 class="learn__t">Design quality extends beyond Figma</h3><p>Auditing built screens showed how much quality depends on implementation.</p></article>
-          <article class="learn" data-reveal><span class="learn__n">05</span><h3 class="learn__t">Designing for AI changes the user’s role</h3><p>People move from doing every task to monitoring agents and handling exceptions.</p></article>
-        </div>
-      </div>
-    </section>
-
 
     <div class="cs-end">
       <div class="container cs-end__inner">

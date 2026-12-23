@@ -35,6 +35,24 @@
 .vid__frame video { display: block; width: 100%; height: auto; }
 .vid figcaption { display: grid; gap: 4px; margin-top: 16px; }
 
+/* ---------- Folds: supporting detail in native <details> ---------- */
+.folds { display: grid; grid-template-columns: minmax(0, 1fr); gap: 10px; margin-top: clamp(32px, 4vw, 48px); }
+.folds .kick { margin-bottom: 2px; }
+.fold { min-width: 0; border: 1px solid rgba(91, 47, 208, .28); border-radius: 14px; background: #fff; scroll-margin-top: calc(var(--header-h) + 64px); }
+.fold__sum { display: flex; align-items: center; justify-content: space-between; gap: 20px; min-height: 64px; padding: 12px 20px; border-radius: 13px; cursor: pointer; list-style: none; transition: background-color .2s; }
+.fold__sum::-webkit-details-marker { display: none; }
+.fold__sum:hover { background: var(--mist); }
+.fold__text { display: grid; gap: 2px 24px; min-width: 0; }
+.fold__t { font: 600 16px/1.4 var(--font-ui); color: var(--ink); }
+.fold__d { font-size: 14px; line-height: 1.5; color: var(--ink3); }
+.fold__icon { position: relative; flex: none; width: 32px; height: 32px; border-radius: 50%; background: var(--mist); color: var(--sky-deep); }
+.fold__sum:hover .fold__icon { background: var(--sky-deep); color: #fff; }
+.fold__icon::before, .fold__icon::after { content: ""; position: absolute; left: 10px; top: 15px; width: 12px; height: 2px; background: currentColor; transition: transform .25s var(--ease-out); }
+.fold__icon::after { transform: rotate(90deg); }
+.fold[open] .fold__icon::after { transform: none; }
+.fold__body { padding: 20px clamp(16px, 2.4vw, 32px) clamp(24px, 3vw, 36px); border-top: 1px solid var(--rule); }
+@media (min-width: 900px) { .fold__text { grid-template-columns: 17rem minmax(0, 1fr); align-items: baseline; } }
+
 /* ---------- Role list ---------- */
 .worked { display: grid; grid-template-columns: minmax(0, 1fr); gap: 14px; margin-top: 28px; counter-reset: wk; }
 .worked li { position: relative; padding: 20px 22px 20px 64px; border: 1px solid var(--rule); border-radius: 14px; background: #fff; font-size: 15px; line-height: 1.6; color: var(--ink2); }
@@ -104,7 +122,7 @@
 .outlist { display: grid; gap: 10px; margin-top: 16px; }
 .outlist li { position: relative; padding-left: 20px; font-size: 15px; line-height: 1.6; color: var(--ink2); }
 .outlist li::before { content: ""; position: absolute; left: 0; top: .62em; width: 8px; height: 8px; border-radius: 2px; background: var(--sky-deep); }
-.intent { margin-top: 28px; padding: 22px 24px; border: 1px dashed rgba(91, 47, 208, .45); border-radius: 16px; background: #fff; }
+.intent {  padding: 22px 24px; border: 1px dashed rgba(91, 47, 208, .45); border-radius: 16px; background: #fff; }
 .intent__k { display: inline-block; margin-bottom: 8px; padding: 3px 10px; border-radius: 999px; background: var(--mist); color: var(--sky-deep); font: 600 12px var(--font-ui); letter-spacing: .12em; text-transform: uppercase; }
 .milestone { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 18px; padding: 20px 24px; border-radius: 16px; background: var(--night); color: #fff; }
 .milestone b { font: 600 clamp(1.2rem, 2.2vw, 1.6rem)/1.2 var(--font-ui); letter-spacing: -.02em; }

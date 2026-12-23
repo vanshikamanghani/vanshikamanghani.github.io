@@ -70,18 +70,18 @@
     </div>
   </div>
 
-  <main id="main" tabindex="-1" class="eng">
+  <main id="main" tabindex="-1" class="eng eng--tight">
 
     <div class="cs-bar">
       <div class="container cs-bar__inner">
         <a class="cs-bar__back" href="../index.html#work"><span aria-hidden="true">←</span> Back to My work</a>
         <span class="cs-bar__title">Nexus Automotive<span class="cs-bar__sub">UX Case Study</span></span>
-      <span class="cs-bar__count"><span data-chapter-out>00</span> / 06</span>
+      <span class="cs-bar__count"><span data-chapter-out>00</span> / 05</span>
       </div>
     </div>
 
-    <!-- ===================== 00 COVER / 01 INTRODUCTION ===================== -->
-    <section class="cover" id="intro" data-chapter="01" aria-labelledby="cs-title">
+    <!-- ===================== 00 COVER ===================== -->
+    <section class="cover" id="intro" data-chapter="00" aria-labelledby="cs-title">
       <div class="cover__decor" aria-hidden="true"><span class="cover__grid-bg"></span><span class="cover__glow"></span></div>
       <div class="container">
         <div class="cover__grid">
@@ -89,11 +89,11 @@
             <span class="eyebrow">Nexus Automotive · AI Product Design · Enterprise UX</span>
             <h1 class="title" id="cs-title" tabindex="-1">Designing Human-Centred <em>AI Engineering</em> for Nexus Automotive</h1>
             <p class="cover__lead">Human-centred AI workflows for automotive system and software engineering.</p>
-            <dl class="meta">
-              <div><dt class="meta__k">My role</dt><dd class="meta__v">User Experience Designer — led UX for the AI-driven engineering workflows</dd></div>
-              <div><dt class="meta__k">System</dt><dd class="meta__v">Nexus Automotive engineering platform</dd></div>
-              <div><dt class="meta__k">Industry</dt><dd class="meta__v">Automotive system &amp; software engineering</dd></div>
-              <div><dt class="meta__k">Deliverables</dt><dd class="meta__v">User journeys, interactive HTML prototypes, reusable patterns</dd></div>
+            <!-- Summary: one <div> per row; add a Team or Timeline row the same way -->
+            <dl class="brief">
+              <div><dt>Problem</dt><dd>People need to see what an agent used, what it is doing and where it failed, and safety-critical artefacts need human review before approval.</dd></div>
+              <div><dt>My role</dt><dd>User Experience Designer, led UX for the AI-driven engineering workflows</dd></div>
+              <div><dt>Outcome</dt><dd>MVP features built; they led the client to commit to the full-scope project</dd></div>
             </dl>
             <ul class="pills" aria-label="Disciplines">
               <li class="pill pill--dk">Human-in-the-loop design</li><li class="pill pill--dk">AI agent UX</li><li class="pill pill--dk">Interaction design</li><li class="pill pill--dk">Prototyping</li><li class="pill pill--dk">Design systems</li>
@@ -102,12 +102,11 @@
           <nav class="chapters" aria-label="Case study chapters">
             <span class="chapters__label">Chapters</span>
             <ol class="chapters__list">
-              <li><a href="#intro-context" data-jump><span>01</span> The brief</a></li>
-              <li><a href="#challenge" data-jump><span>02</span> The challenge</a></li>
-              <li><a href="#roles" data-jump><span>03</span> People &amp; context</a></li>
-              <li><a href="#mapping" data-jump><span>04</span> Process</a></li>
-              <li><a href="#decisions" data-jump><span>05</span> Key decisions</a></li>
-              <li><a href="#outcome" data-jump><span>06</span> Outcome</a></li>
+              <li><a href="#intro-context" data-jump><span>01</span> The challenge</a></li>
+              <li><a href="#roles" data-jump><span>02</span> People &amp; context</a></li>
+              <li><a href="#mapping" data-jump><span>03</span> Process</a></li>
+              <li><a href="#decisions" data-jump><span>04</span> Key decisions</a></li>
+              <li><a href="#outcome" data-jump><span>05</span> Outcome</a></li>
             </ol>
           </nav>
         </div>
@@ -121,77 +120,55 @@
       </div>
     </section>
 
+    <!-- ===================== 01 THE CHALLENGE ===================== -->
     <section class="s s--white" id="intro-context" data-chapter="01" aria-labelledby="h-01">
       <div class="container">
-        <div class="s-head"><span class="s-head__label">The brief</span><span class="s-head__num">01 / 06</span></div>
+        <div class="s-head"><span class="s-head__label">The challenge</span><span class="s-head__num">01 / 05</span></div>
         <div class="g2">
           <div data-reveal><h2 class="h2" id="h-01">AI can do the work. <em>Engineers stay accountable.</em></h2></div>
           <div data-reveal>
-            <p class="lede">I designed human-centred AI workflows for Nexus Automotive: making complex engineering work visible, reviewable and safe to hand off.</p>
-            <p class="body"><strong>My work:</strong> journeys, interaction patterns and interactive prototypes, shaped with product and engineering.</p>
+            <p class="lede">I designed journeys, interaction patterns and interactive HTML prototypes that make complex engineering work visible, reviewable and safe to hand off, shaped with product and engineering.</p>
           </div>
         </div>
-        <div class="vehicle-context mt-m" aria-labelledby="vehicle-context-title">
-          <div class="vehicle-context__intro" data-reveal>
-            <span class="kick">Automotive system context</span>
-            <h3 class="h3" id="vehicle-context-title">Connected vehicle systems, with people in control.</h3>
-          </div>
-          <div class="vehicle-context__domains">
-            <figure class="vehicle-figure vehicle-figure--car" data-reveal>
-              <img src="assets/illustrations/vehicle-systems.svg" width="1000" height="560" alt="Detailed top-down technical wireframe of an automotive vehicle, with visible body panels, cabin, seats, steering wheel, wheels and sensors." loading="lazy" decoding="async">
-              <figcaption><b>Vehicle systems · top view</b><span>Illustrative technical drawing</span></figcaption>
-            </figure>
-            <div class="vehicle-domain-list" role="list" aria-label="Automotive engineering domains">
-              <article class="vehicle-domain" role="listitem" data-reveal><span class="vehicle-domain__num">01</span><div><h4>ADAS &amp; autonomy</h4><p>Perception, hazards and system behaviour</p></div></article>
-              <article class="vehicle-domain" role="listitem" data-reveal><span class="vehicle-domain__num">02</span><div><h4>Brake-by-wire safety</h4><p>Requirements, hazards and traceability</p></div></article>
-              <article class="vehicle-domain" role="listitem" data-reveal><span class="vehicle-domain__num">03</span><div><h4>Infotainment</h4><p>Software design and coding compliance</p></div></article>
-            </div>
-          </div>
-          <figure class="vehicle-figure vehicle-figure--loop" data-reveal>
-            <img src="assets/illustrations/vehicle-review-loop.svg" width="1200" height="520" alt="AI agents prepare engineering work; an engineer checks inputs, reviews evidence, and approves or returns the work." loading="lazy" decoding="async">
-            <figcaption><b>AI assists; an engineer decides</b><span>Validate · review · approve or return</span></figcaption>
-          </figure>
-          <p class="vehicle-context__note">Prototype screens use illustrative demo identities and data. Diagrams are explanatory, not product screens.</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- ===================== 02 THE CHALLENGE ===================== -->
-    <section class="s s--paper" id="challenge" data-chapter="02" aria-labelledby="h-02">
-      <div class="container">
-        <div class="s-head"><span class="s-head__label">The challenge</span><span class="s-head__num">02 / 06</span></div>
-        <h2 class="h2" id="h-02" data-reveal>Make AI work <em>understandable and accountable.</em></h2>
-        <div class="g3 mt-m">
+        <div class="g3 mt-m" id="challenge">
           <article class="card" data-reveal><span class="card__n">01</span><h3 class="h4">Complex dependencies</h3><p class="body">Agents rely on requirements, standards, project inputs and approved upstream work.</p></article>
           <article class="card" data-reveal><span class="card__n">02</span><h3 class="h4">Unclear execution</h3><p class="body">People need to see what an agent used, what it is doing, and where it failed.</p></article>
           <article class="card" data-reveal><span class="card__n">03</span><h3 class="h4">Safety-critical decisions</h3><p class="body">Generated artefacts need human review before approval or downstream use.</p></article>
         </div>
-        <div class="statement" data-reveal>
-          <span class="statement__k">Design goal</span>
-          <p>Let AI accelerate the work while keeping <em>judgement and accountability with engineers.</em></p>
-        </div>
       </div>
     </section>
 
-    <!-- ===================== 03 PEOPLE & CONTEXT ===================== -->
-    <section class="s s--white" id="roles" data-chapter="03" aria-labelledby="h-03">
+    <!-- ===================== 02 PEOPLE & CONTEXT ===================== -->
+    <section class="s s--paper" id="roles" data-chapter="02" aria-labelledby="h-02">
       <div class="container">
-        <div class="s-head"><span class="s-head__label">People &amp; context</span><span class="s-head__num">03 / 06</span></div>
-        <h2 class="h2" id="h-03" data-reveal>Different roles. <em>One connected engineering flow.</em></h2>
-        <p class="lede" data-reveal>The design connects the people who create inputs, work with agent outputs and govern the platform.</p>
+        <div class="s-head"><span class="s-head__label">People &amp; context</span><span class="s-head__num">02 / 05</span></div>
+        <h2 class="h2" id="h-02" data-reveal>Different roles. <em>One connected engineering flow.</em></h2>
         <div class="g3 mt-m">
           <article class="card" data-reveal><span class="card__n">System engineering</span><h3 class="h4">Review requirements &amp; safety</h3><p class="body">See the evidence behind generated analyses, resolve open items and approve work for the next phase.</p></article>
           <article class="card" data-reveal><span class="card__n">Software engineering</span><h3 class="h4">Build on approved inputs</h3><p class="body">Provide validated source inputs, generate engineering artefacts and maintain context across hand-offs.</p></article>
           <article class="card" data-reveal><span class="card__n">Knowledge &amp; platform roles</span><h3 class="h4">Keep agents grounded</h3><p class="body">Review source knowledge, manage access and keep governance actions traceable.</p></article>
         </div>
+        <div class="vehicle-context mt-s">
+          <div class="vehicle-context__domains">
+            <figure class="vehicle-figure vehicle-figure--car" data-reveal>
+              <img src="assets/illustrations/vehicle-systems.svg" width="1000" height="560" alt="Detailed top-down technical wireframe of an automotive vehicle, with visible body panels, cabin, seats, steering wheel, wheels and sensors." loading="lazy" decoding="async">
+              <figcaption><b>Vehicle systems · top view</b><span>Illustrative technical drawing</span></figcaption>
+            </figure>
+            <ul class="vehicle-domain-list" aria-label="Automotive engineering domains">
+              <li class="vehicle-domain" data-reveal><span class="vehicle-domain__num">01</span><div><h4>ADAS &amp; autonomy</h4><p>Perception, hazards and system behaviour</p></div></li>
+              <li class="vehicle-domain" data-reveal><span class="vehicle-domain__num">02</span><div><h4>Brake-by-wire safety</h4><p>Requirements, hazards and traceability</p></div></li>
+              <li class="vehicle-domain" data-reveal><span class="vehicle-domain__num">03</span><div><h4>Infotainment</h4><p>Software design and coding compliance</p></div></li>
+            </ul>
+          </div>
+        </div>
       </div>
     </section>
 
     <!-- ===================== 03 PROCESS ===================== -->
-    <section class="s s--night" id="mapping" data-chapter="04" aria-labelledby="h-04">
+    <section class="s s--night" id="mapping" data-chapter="03" aria-labelledby="h-03">
       <div class="container">
-        <div class="s-head"><span class="s-head__label">The process</span><span class="s-head__num">04 / 06</span></div>
-        <h2 class="h2" id="h-04" data-reveal>One connected lifecycle. <em>Two deliberate human checkpoints.</em></h2>
+        <div class="s-head"><span class="s-head__label">The process</span><span class="s-head__num">03 / 05</span></div>
+        <h2 class="h2" id="h-03" data-reveal>One connected lifecycle. <em>Two deliberate human checkpoints.</em></h2>
         <p class="lede" data-reveal>Requirements &amp; safety → architecture → code generation → MIL/SIL testing → HIL integration testing.</p>
         <ol class="flow" data-reveal>
           <li class="flow__step"><span class="flow__n">1</span><span class="flow__actor flow__actor--human">Engineer</span><span class="flow__title">Choose phase and agent</span><span class="flow__ui">Start the relevant engineering run.</span></li>
@@ -203,11 +180,11 @@
       </div>
     </section>
 
-    <!-- ===================== 05 KEY DESIGN DECISIONS (merged decisions + solution) ===================== -->
-    <section class="s s--white" id="decisions" data-chapter="05" aria-labelledby="h-05">
+    <!-- ===================== 04 KEY DESIGN DECISIONS (merged decisions + solution) ===================== -->
+    <section class="s s--white" id="decisions" data-chapter="04" aria-labelledby="h-04">
       <div class="container">
-        <div class="s-head"><span class="s-head__label">Key design decisions</span><span class="s-head__num">05 / 06</span></div>
-        <h2 class="h2" id="h-05" data-reveal>Trust comes from <em>what engineers can inspect and control.</em></h2>
+        <div class="s-head"><span class="s-head__label">Key design decisions</span><span class="s-head__num">04 / 05</span></div>
+        <h2 class="h2" id="h-04" data-reveal>Trust comes from <em>what engineers can inspect and control.</em></h2>
         <p class="lede" data-reveal>Four decisions shaped the workflow. Each one makes AI work visible, reviewable or traceable at the moment an engineer needs it.</p>
         <article class="chal" aria-labelledby="dec-1">
           <div class="chal__head" data-reveal><span class="chal__n">Decision 01</span><h3 class="chal__q" id="dec-1">Show the agent’s work while it runs.</h3></div>
@@ -304,11 +281,11 @@
       </div>
     </section>
 
-    <!-- ===================== 06 OUTCOME ===================== -->
-    <section class="s s--paper" id="outcome" data-chapter="06" aria-labelledby="h-06">
+    <!-- ===================== 05 OUTCOME ===================== -->
+    <section class="s s--paper" id="outcome" data-chapter="05" aria-labelledby="h-05">
       <div class="container">
-        <div class="s-head"><span class="s-head__label">Outcome</span><span class="s-head__num">06 / 06</span></div>
-        <h2 class="h2" id="h-06" data-reveal>From MVP <em>to the full-scope project.</em></h2>
+        <div class="s-head"><span class="s-head__label">Outcome</span><span class="s-head__num">05 / 05</span></div>
+        <h2 class="h2" id="h-05" data-reveal>From MVP <em>to the full-scope project.</em></h2>
         <div class="statement" data-reveal>
           <span class="statement__k">Result</span>
           <p>The MVP features were built, and they <em>led the client to commit to the full-scope project.</em></p>

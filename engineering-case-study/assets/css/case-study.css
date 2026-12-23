@@ -44,6 +44,13 @@
   font-family: var(--font-body);
   color-scheme: light;
 }
+/* Condensed studies: less air between sections and above the title */
+.eng--tight { --s-pad: clamp(56px, 5.4vw, 76px); }
+.eng--tight .lede + .body { margin-top: 12px; }
+.eng--tight .vehicle-context { padding: clamp(16px, 2vw, 26px); }
+.eng--tight .cover { padding-block: clamp(40px, 4.5vw, 64px) clamp(36px, 4vw, 56px); }
+.eng--tight .hero-stack { margin-top: clamp(36px, 4vw, 56px); }
+@media (min-width: 900px) { .eng--tight .vehicle-context__domains { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 .eng :focus-visible { outline: 3px solid var(--sky-deep); outline-offset: 3px; }
 .eng .s--night :focus-visible, .eng .cover :focus-visible { outline-color: var(--sky); }
 
@@ -84,6 +91,8 @@
 .eng .meta__k { margin-bottom: 6px; font: 600 12px var(--font-ui); letter-spacing: .2em; text-transform: uppercase; color: var(--sky); }
 .eng .meta__v { font-size: 14px; line-height: 1.5; color: #e4e7f5; }
 @media (min-width: 900px) { .eng .meta { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+.eng .brief { --brief-line: var(--night-line); --brief-key: var(--sky); margin-block: 26px 22px; }
+.eng .brief dd { color: #e4e7f5; }
 .eng .pills { display: flex; flex-wrap: wrap; gap: 6px; }
 .eng .pill { padding: 6px 14px; border-radius: 999px; font: 500 12px var(--font-ui); }
 .eng .pill--dk { background: var(--night-2); color: #cdd6f6; border: 1px solid var(--night-line); }
@@ -235,7 +244,7 @@
 
 /* ---------- Lifecycle diagram (section 04) ---------- */
 .flow { position: relative; display: grid; grid-template-columns: minmax(0, 1fr); gap: 14px; margin-top: 36px; counter-reset: flow; }
-.flow__step { position: relative; display: grid; grid-template-columns: 44px minmax(0, 1fr); gap: 4px 16px; padding: 20px; border-radius: 16px; background: var(--night-2); border: 1px solid var(--night-line); }
+.flow__step { position: relative; display: grid; align-content: start; grid-template-columns: 44px minmax(0, 1fr); gap: 4px 16px; padding: 20px; border-radius: 16px; background: var(--night-2); border: 1px solid var(--night-line); }
 .flow__n { grid-row: span 3; display: grid; place-items: center; width: 44px; height: 44px; border-radius: 50%; background: var(--night); border: 1px solid var(--night-line); color: var(--sky); font: 600 15px var(--font-ui); }
 .flow__actor { display: inline-flex; align-items: center; gap: 6px; font: 600 12px var(--font-ui); letter-spacing: .14em; text-transform: uppercase; color: #9aa3c9; }
 .flow__actor::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: currentColor; }
